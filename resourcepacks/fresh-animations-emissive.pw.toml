@@ -1,13 +1,13 @@
 name = "Fresh Animations: Emissive"
-filename = "FA-Emissive-v1.7.zip"
+filename = "FA+Emissive-v1.7.zip"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "f7cf8c02f166611340d5f2a062a3ad2145365b21"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/VRS2YQn9/versions/A3tITCIa/FA%2BEmissive-v1.7.zip"
+hash-format = "sha512"
+hash = "3b7fc541086ee7928dc5a81fb43914ad0846f59f6bffd8fedcb4089a58051e62ed699f8bb91d7b96e20a34e1a0d9fe3ff33ea4603642d022cdd473c8bb20f6ae"
 
 [update]
-[update.curseforge]
-file-id = 9381495
-project-id = 1346083
+[update.modrinth]
+mod-id = "VRS2YQn9"
+version = "A3tITCIa"

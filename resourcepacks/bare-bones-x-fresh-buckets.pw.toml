@@ -3,11 +3,11 @@ filename = "Bare Bones x Fresh Buckets.zip"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "56b93ff3747b7b0da1ec806c3ffb5ac36fa6ac4b"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/JW8mq2Rl/versions/SMgneIZQ/Bare%20Bones%20x%20Fresh%20Buckets.zip"
+hash-format = "sha512"
+hash = "99ea7cfd8e254bd90f4060df5466b8ef4c3d470e421dfbb46d48ea3e57dc2d9a03969640cded883e11794b59e305359bf1d56e33cbffddc1ddcdaa3af5f7185d"
 
 [update]
-[update.curseforge]
-file-id = 8998840
-project-id = 1553671
+[update.modrinth]
+mod-id = "JW8mq2Rl"
+version = "SMgneIZQ"

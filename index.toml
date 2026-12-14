@@ -2373,12 +2373,12 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/bare-bones-pbr-x128.pw.toml"
-hash = "cd71df9b0a09b509c8c8984ef7e203ada84c5e7d360b4ec7879f71f0c74975a9"
+hash = "b17b919effb431a19e8a2d0f6fd1db7a030d710ae013e0b5dfca74fb31baba54"
 metafile = true
 
 [[files]]
 file = "resourcepacks/bare-bones-x-fresh-animations-player-extension.pw.toml"
-hash = "f3d1d1d90a5a459c8e069461bd218a31ff567888afe59eabecf9e5acf14fafbf"
+hash = "e4b82bdc7a596caec48ac37d1e19c6678e2fa5841c12fff0e390578a67a85d78"
 metafile = true
 
 [[files]]
@@ -2388,7 +2388,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/bare-bones-x-fresh-buckets.pw.toml"
-hash = "2b092bd329df35b678f053b3f4e95e0d0aabcca718fc7dacf0d847999020dbb5"
+hash = "247f536db1d4acba6fce4bcbeedb7f4e20687429de9159ad2f0c9bb1c7358133"
 metafile = true
 
 [[files]]
@@ -2397,8 +2397,13 @@ hash = "bdd8827e7231d6fcd69a4613685c16e3e380298da398f819cb4d256095d386c0"
 metafile = true
 
 [[files]]
+file = "resourcepacks/better-gui-sophisticated-backpacks.pw.toml"
+hash = "7c3076aee1cff8954c35c60714c3833b222f11df40ba6d44b4086c9175d5269a"
+metafile = true
+
+[[files]]
 file = "resourcepacks/better-lanterns.pw.toml"
-hash = "6804e0b2f5c45be49e552c0b851faedbb498f06c56538a2a7bf374342de806b2"
+hash = "a7fc8c31dabaa7c69e27865c7302c3bf750a17fc627746a34c3a8d07a41fbbcd"
 metafile = true
 
 [[files]]
@@ -2408,42 +2413,37 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/clean-connected-glass.pw.toml"
-hash = "be6bdcd7b49c342f90284aae74678a2881136d271cbf908e43a7f7bfe8ac6483"
-metafile = true
-
-[[files]]
-file = "resourcepacks/connected-glass-packs.pw.toml"
-hash = "4a749bbb16f0950a0b9ee862f97126ed7218720de3983c07e18cb6fc4c3c2b17"
+hash = "e9b3a2212608fdc994b8c092a463a9be5f844306c5e57eb05cfd3afeda81631c"
 metafile = true
 
 [[files]]
 file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
-hash = "6d6b7da245ca52c3dcfa20907de5934af51634f07319c3072b26a7f9971e1738"
+hash = "92b873f62ee5f13702757ed97e5dffc563c927a61cfc1a35204724b21790727a"
 metafile = true
 
 [[files]]
-file = "resourcepacks/drigo-3d-lantern-s-x-punchy.pw.toml"
-hash = "8d291f01015f9d8836591a992ad8bd3f6550713b1de2136bde7ae7ac347019d2"
+file = "resourcepacks/drigo-3d-lanterns-x-punchy.pw.toml"
+hash = "c5db495f6fc7e5cac8256ef612f4db8d9c817e0701b1e836b4cd5d57141b038a"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations-details.pw.toml"
-hash = "6933af18e4040c6063d55b0bb1426a6815f769fe104288653be917e47dc252d1"
+hash = "a65280d89ab39c4be7f428a6bf8152b041008719201dd090482e6e528667d908"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations-emissive.pw.toml"
-hash = "37a916754835bf40481ff4d1c1f9787f8beb5fe1527b28b1cf48ff6d83c094ee"
+hash = "a9964f08abf451666765f1b55728bf0d718d20cad06778769e209aaf1ee44ce2"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations-spiders.pw.toml"
-hash = "2275880baaa18ca7b8e2044e9efef791be09b7071c373a8e4198c59dd4ab29e0"
+hash = "c9b7f728c0a6feba17431287eb350924441a74f6e71a36991a60c61587506585"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
-hash = "2cd84eba61c3b2114bb6566a94eee20406d5e9fc4a57ef8d0e4b7fad11f25c24"
+hash = "6a489b37b949921beffb24adb91d6f572c4ee82668b7dc15b8aaedd767476aad"
 metafile = true
 
 [[files]]
@@ -2458,22 +2458,12 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/hyper-punchy.pw.toml"
-hash = "9dc93914c4639bc411ccf7fd345832fe92966064813f6bdffb5878d96e95c5a1"
-metafile = true
-
-[[files]]
-file = "resourcepacks/moonsu-better-gui-for-sophisticated-backpacks.pw.toml"
-hash = "8c9a175a41b2e89d8802ef4dd77b81157785859c5e69bb563a932d7d4e20e54d"
+hash = "455ddd7f0d92252a08a1f8103e00ebaa70871298bbcf07588ac291e6394db7fd"
 metafile = true
 
 [[files]]
 file = "resourcepacks/motschens-better-leaves.pw.toml"
 hash = "8dfb9c20ca9bb8ef35db6edbfbd5d4a0bebeb6c74d1a4abc62fb64e4508c1f7b"
-metafile = true
-
-[[files]]
-file = "resourcepacks/punchy-mod-chinese-translation-pack-punchy.pw.toml"
-hash = "1ec71378e6bc274f4abb7884a739909c870b2a2e723565db2eaa5f016c00b600"
 metafile = true
 
 [[files]]
@@ -2488,17 +2478,17 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/torches-reimagined.pw.toml"
-hash = "fded902ed57ada21a7b0f873f91bba504429fb0c6ef7708dde62f0b8ba3dd7f1"
+hash = "3192b1c7888748079ac64a45748a8a4807f41fa81b098f60476645e0352c83fc"
 metafile = true
 
 [[files]]
 file = "resourcepacks/visual-travelers-titles.pw.toml"
-hash = "6488e8100ae61aed581986f7a7a371590f4dcd20e031d86c3cf9ec53edc28aef"
+hash = "9ea3a9fa36403c9b2cbf88e8113ef1cd4520e860c789bb898b9f413bab8c7020"
 metafile = true
 
 [[files]]
 file = "resourcepacks/wisps-better-lanterns.pw.toml"
-hash = "b9e37371ea1f22c0799ea507aab2ea6d0c2a86fad04adc388c96588e1d58e078"
+hash = "80e9e635424f3ff7df1855494aab3712bdb78b1588571b6f55eb45281dec9a94"
 metafile = true
 
 [[files]]
@@ -2515,18 +2505,18 @@ hash = "335d3e0f28b42381f929c9997dd188cd656178904833c2d1b01dfd3e098b0569"
 metafile = true
 
 [[files]]
-file = "shaderpacks/hyshaders-fantasy-edition.pw.toml"
-hash = "35026e8b068d957a2afb3951561d62326393eb182617e62cefd26fe8850317cf"
+file = "shaderpacks/hyshaders-fantasy.pw.toml"
+hash = "e1e0611c5d89bdb8ee2428e685682988003b4230f05ee6a21ae66137aad773cf"
 metafile = true
 
 [[files]]
-file = "shaderpacks/kappa-shader-by-rre36.pw.toml"
-hash = "c53cd275ac72dbe67b8da15f14ea7f0bc7abbc1598ac094f0f5338a478f0f097"
+file = "shaderpacks/kappa-shader.pw.toml"
+hash = "d1e5e5526a0c8a1c18efbc32982149b3a05fa5210ddc67b1acdc91d7bde4ac02"
 metafile = true
 
 [[files]]
 file = "shaderpacks/nostalgia-shader.pw.toml"
-hash = "d233ca09a78872f9508907bf71551b0067540785121e5d5b5f24c477ebe06c31"
+hash = "45c38ced99ece596768dff923534dc9acfe5f4493ed9549b047024a9707c186c"
 metafile = true
 
 [[files]]

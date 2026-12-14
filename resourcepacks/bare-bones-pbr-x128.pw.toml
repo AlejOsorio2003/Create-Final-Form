@@ -1,13 +1,13 @@
 name = "Bare Bones PBR x128"
-filename = "Bare-Bones-PBR.zip"
+filename = "Bare Bones PBR.zip"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "a4fc5b99af61c43fef9875d5681fce2c1d534b6e"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/IAEOKZEA/versions/IQGwijHo/Bare%20Bones%20PBR.zip"
+hash-format = "sha512"
+hash = "136a879c7abe08ee9afef470f718131fd5f24009e12e87796f4e769280614ce7e06907ea34bdf693dc74dd09cf4ff98ac193d76031c502baa30b781e172c8aab"
 
 [update]
-[update.curseforge]
-file-id = 9492800
-project-id = 1550467
+[update.modrinth]
+mod-id = "IAEOKZEA"
+version = "IQGwijHo"

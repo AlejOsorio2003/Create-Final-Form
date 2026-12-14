@@ -1,0 +1,13 @@
+name = "HyShaders - Fantasy Edition"
+filename = "HyShaders Fantasy.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/secFqfgB/versions/ETtf2JC5/HyShaders%20Fantasy.zip"
+hash-format = "sha512"
+hash = "2e47ee2b1d9b1817a9d6de5641bdc1f960d6cb9c9494b0770328a16d56d51b6a91f63edc5c1c636a49cc1bb5cf3440b057b7f641f319599768aab7d7acba2a26"
+
+[update]
+[update.modrinth]
+mod-id = "secFqfgB"
+version = "ETtf2JC5"

@@ -3,11 +3,11 @@ filename = "Wisps Better Lanterns v3.1.0.zip"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "bc81a60f1241d081f289104c284b01ef59aad9c3"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/p6yKlpXV/versions/DezUcFtr/Wisps%20Better%20Lanterns%20v3.1.0.zip"
+hash-format = "sha512"
+hash = "9bac2ef4f5e89532f99c6b49ee8be064acee526ef3eed3834a807a31b32b799f1f5621a8954848c3746b0ad2a3ba9d2b09230751a2debcda8f57e7e71ce98c67"
 
 [update]
-[update.curseforge]
-file-id = 8690594
-project-id = 1229201
+[update.modrinth]
+mod-id = "p6yKlpXV"
+version = "DezUcFtr"
