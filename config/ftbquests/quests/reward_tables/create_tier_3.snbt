@@ -1,0 +1,32 @@
+{
+	id: "7F7779F90B210F0F"
+	loot_size: 1
+	order_index: 8
+	rewards: [
+		{ id: "64D1CB5854D13395", item: { components: { "ftbquests:missing_item": "createteleporters:custom_portal" }, count: 1, id: "ftbquests:missing_item" } }
+		{
+			count: 4
+			id: "605D38D9D275EB90"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createteleporters:quantum_mechanism"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{ id: "49DE818DFE393611", item: { count: 1, id: "create_sa:portable_drill" } }
+		{ id: "5165B3C648AF7F8D", item: { count: 1, id: "create_sa:grapplin_whisk" } }
+		{ id: "659F130FE5CDE0A6", item: { count: 1, id: "create_sa:block_picker" } }
+		{ id: "25580EFE1CC106FC", item: { count: 1, id: "createaddition:alternator" } }
+		{ id: "6A31B5319AA01F69", item: { count: 1, id: "createaddition:electric_motor" } }
+		{
+			count: 4
+			id: "002EEEEF5AAA5B17"
+			item: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+		}
+	]
+}

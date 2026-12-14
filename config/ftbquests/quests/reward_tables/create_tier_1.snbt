@@ -1,0 +1,214 @@
+{
+	id: "64953347E24136AB"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 4
+			id: "62B318FAB120EA93"
+			item: {
+				count: 1
+				id: "create:iron_sheet"
+			}
+		}
+		{
+			count: 4
+			id: "3BD47BC4A2BF1895"
+			item: {
+				count: 1
+				id: "create:golden_sheet"
+			}
+		}
+		{
+			count: 4
+			id: "5482BF0C9ED81DDA"
+			item: {
+				count: 1
+				id: "create:copper_sheet"
+			}
+		}
+		{
+			count: 8
+			id: "1CACCA20804A54D6"
+			item: {
+				count: 1
+				id: "create:iron_sheet"
+			}
+		}
+		{
+			count: 8
+			id: "70EB0A585B52EB80"
+			item: {
+				count: 1
+				id: "create:golden_sheet"
+			}
+		}
+		{
+			count: 8
+			id: "1D6DE788908C1E3F"
+			item: {
+				count: 1
+				id: "create:copper_sheet"
+			}
+		}
+		{ id: "5045FBCF94E7FD23", item: { count: 1, id: "create:clutch" } }
+		{
+			count: 2
+			id: "2976F75BE26BDA5C"
+			item: {
+				count: 1
+				id: "create:clutch"
+			}
+		}
+		{ id: "618B8CF2D3DA958E", item: { count: 1, id: "create:gearshift" } }
+		{
+			count: 2
+			id: "5D6AD96B56AD36C6"
+			item: {
+				count: 1
+				id: "create:gearshift"
+			}
+		}
+		{
+			count: 4
+			id: "34116DD205343B3D"
+			item: {
+				count: 1
+				id: "create:andesite_funnel"
+			}
+		}
+		{
+			count: 4
+			id: "7CF16EF1D99054E7"
+			item: {
+				count: 1
+				id: "create:andesite_tunnel"
+			}
+		}
+		{
+			count: 2
+			id: "179D5C60469BC9B2"
+			item: {
+				count: 1
+				id: "minecraft:copper_block"
+			}
+		}
+		{
+			count: 4
+			id: "74A2EAA5B463166F"
+			item: {
+				count: 1
+				id: "minecraft:copper_block"
+			}
+			weight: 0.75f
+		}
+		{
+			count: 16
+			id: "1474B633B1109A67"
+			item: {
+				count: 1
+				id: "minecraft:copper_block"
+			}
+			weight: 0.05f
+		}
+		{
+			count: 4
+			id: "1B7A28EB79C1CF13"
+			item: {
+				count: 1
+				id: "create:fluid_pipe"
+			}
+			weight: 0.825f
+		}
+		{
+			count: 8
+			id: "184824BEDA02BD0E"
+			item: {
+				count: 1
+				id: "create:fluid_pipe"
+			}
+		}
+		{
+			count: 16
+			id: "7A2A774DFCB02BFE"
+			item: {
+				count: 1
+				id: "create:fluid_pipe"
+			}
+			weight: 0.825f
+		}
+		{ id: "4934BB1E545738E6", item: { count: 1, id: "create:fluid_tank" } }
+		{
+			count: 2
+			id: "7C7C22359FA1454C"
+			item: {
+				count: 1
+				id: "create:redstone_link"
+			}
+		}
+		{ id: "368E172A030E0D40", item: { count: 1, id: "create:speedometer" } }
+		{ id: "3CE10F3ADB5E7DB5", item: { count: 1, id: "create:stressometer" } }
+		{ id: "2F15BA67E967BAEB", item: { count: 1, id: "create:chain_conveyor" } }
+		{
+			count: 16
+			id: "74C73DD13B72ECA9"
+			item: {
+				count: 1
+				id: "create:cardboard"
+			}
+		}
+		{
+			count: 4
+			id: "4C42587C87E8E27B"
+			item: {
+				count: 1
+				id: "createaddition:spool"
+			}
+		}
+		{ id: "2B73248E6674662D", item: { count: 1, id: "createaddition:copper_spool" } }
+		{
+			count: 4
+			id: "54F0A670BB6EC6C4"
+			item: {
+				count: 1
+				id: "create:copper_backtank"
+			}
+		}
+		{ id: "200BAC7D54A4725D", item: { count: 1, id: "create_sa:medium_filling_tank" } }
+		{ id: "5827D92B0047C4ED", item: { count: 1, id: "create_sa:large_filling_tank" } }
+		{ id: "46A029B379082226", item: { count: 1, id: "create_sa:medium_fueling_tank" } }
+		{ id: "1BCC9B5BB0161CA0", item: { count: 1, id: "create_sa:large_fueling_tank" } }
+		{
+			count: 2
+			id: "6A0413F9122A68B8"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createbigcannons:casting_sand"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			count: 4
+			id: "41964CF67F1637CC"
+			item: {
+				components: {
+					"ftbquests:missing_item": "create_new_age:heat_pipe"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{ id: "79B89F900346812D", item: { components: { "ftbquests:missing_item": "create_new_age:heat_pump" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "7843EE71D82795FD", item: { components: { "ftbquests:missing_item": "create_new_age:heater" }, count: 1, id: "ftbquests:missing_item" } }
+		{
+			count: 16
+			id: "7094B8E31EF21A6D"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+		}
+	]
+}

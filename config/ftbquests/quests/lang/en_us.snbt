@@ -1,0 +1,961 @@
+{
+	chapter.110A2D82AA29D087.title: "Create Power Loader"
+	chapter.13EC1FC7D05736DB.title: "Create Copycats+"
+	chapter.1CFC7955957D28B7.title: "Create Central Kitchen"
+	chapter.1E0B14B8BEAE3175.title: "Create Stuff 'N Additions"
+	chapter.2C01B533A740374E.title: "Create Dynamic Village"
+	chapter.33021E57B30F260E.title: "Create Jetpacks"
+	chapter.3622E1AD389D82D2.title: "Create Trading Floor"
+	chapter.39BB339AB3552052.title: "Create Bells \\& Whistles"
+	chapter.4206A58542561BF0.title: "Create Connected"
+	chapter.4207541FDD188A27.title: "Create Deco"
+	chapter.47EB3439E6169574.title: "Create Ore Excavation"
+	chapter.4F4F6850BD5E7C5A.title: "Create Mechanical Companion"
+	chapter.5BEDBE84F5BBDEB5.title: "&a&lCreate Evolution&r&r"
+	chapter.5C3FF9D1ECAC4860.title: "&6&lCreate"
+	chapter.651D199B3117936B.title: "Create Slice \\& Dice"
+	chapter.66F98B6CCBBBF2A2.title: "Create Crafts \\& Additions"
+	chapter_group.016E7930A18C22D6.title: "&2&l<< Utilities >>&r&r"
+	chapter_group.367054A999B2DC54.title: "&l<< General >>&r"
+	chapter_group.4790991458FCADEF.title: "&3&l<< Automation >>&r&r"
+	chapter_group.596B51337CD9175E.title: "&5&l<< Decoration >>&r&r"
+	chapter_group.59731A7C8B320092.title: "&4&l<< Vehicles >>&r&r"
+	quest.00ACD837E30165B3.quest_desc: ["Generates rotational energy from FE. Can act as a peripheral for ComputerCraft. Enables bridging between electrical mods and Create's kinetic systems."]
+	quest.018C899D0D27FAF7.quest_desc: [
+		"Much like a Lever, the Powered Latch can be right-clicked to turn it on or off. It emits a redstone signal that can be toggled on or off by other signals."
+		""
+		"When powered from the side, the Powered Latch is turned off. When powered from the back, the Powered Latch is turned on."
+	]
+	quest.018C899D0D27FAF7.quest_subtitle: "The Powered Latch emits a redstone signal that can be toggled on or off by other signals."
+	quest.038C1B51E29482E4.quest_subtitle: "Decoration Block"
+	quest.0402E92EB181F281.quest_subtitle: "Decoration Block"
+	quest.0488989FD7F5AF42.quest_desc: ["Obtained by putting an Iron Ingot in a Rolling Mill."]
+	quest.0488989FD7F5AF42.quest_subtitle: "Crafting component."
+	quest.04B2B0351546810E.quest_subtitle: "Decoration Block"
+	quest.06738D4C5672FC30.quest_subtitle: "Decoration Block"
+	quest.06C3F8867FB76CD3.quest_subtitle: "Decoration Block"
+	quest.0756F9AE5F2C72EF.quest_desc: ["&dSpeed&r refers to how quickly a rotational component is spinning; it is measured in Rotations Per Minute (RPM) and can be seen with a Speedometer."]
+	quest.0756F9AE5F2C72EF.title: "&dSpeed"
+	quest.075E97B2BB5F93DF.quest_desc: ["Items cannot be added or removed by the player, but by components such as Chutes, Funnels, and Item Hatches."]
+	quest.075E97B2BB5F93DF.quest_subtitle: "By default, each Item Vault block has a storage space of 20 stacks."
+	quest.0806457A991F01C2.quest_subtitle: "Decoration Block"
+	quest.0814C2D125137D91.quest_desc: [
+		""
+		"{ \"text\": \"Create Ore Excavation\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7EEA09630CE62CE6\" } }"
+	]
+	quest.0834527ED1C0E83B.quest_desc: ["Allows FE to be carried into and used inside Create contraptions."]
+	quest.089F935634066F2C.quest_subtitle: "Decoration Block"
+	quest.08AF9A4BF08A3178.quest_desc: [
+		"A Nixie Tube may be used to display Redstone signal strength of the connected redstone component. It will display the highest connected signal strength."
+		""
+		"When right clicked with a named Name Tag or a Clipboard with text, the Nixie Tube as well as adjacent Nixie Tubes will display the text."
+	]
+	quest.08AF9A4BF08A3178.quest_subtitle: "The Nixie Tube is a block that can display text or numbers."
+	quest.09BE3D92053AE1F8.quest_desc: ["When attempting to place the Roller on the top face of a block, it will be placed one block above it, similarly to a Mechanical Mixer or Mechanical Press. Though it appears to take up a few blocks of space, it only takes up one. There is also Placement Assist functionality, allowing for easy placement of Rollers to either of two sides of a roller. The Roller can be picked up by sneak using a Wrench on it."]
+	quest.09BE3D92053AE1F8.quest_subtitle: "The Mechanical Roller can be used on Contraptions to clear and pave a path."
+	quest.0ABCC30DE11FCCB2.quest_subtitle: "Decoration Block"
+	quest.0B7FC480B3025463.quest_subtitle: "Decoration Block"
+	quest.0B8148DAF5CC9DF1.quest_desc: ["High current"]
+	quest.0B8814167E371927.quest_subtitle: "Decoration Block"
+	quest.0BAF6C7CDBE66846.quest_subtitle: "Decoration Block"
+	quest.0BBE6CADED48A971.quest_desc: [
+		"Click a Stock Link with the Stock Ticker to connect it to that network. Place a Mob in a Seat or a Blaze Burner behind the Stock Ticker to turn it into a Stock Keeper."
+		""
+		"The Stock Keeper can see all the items on the network. The UI displays how many Stock Links are connected. If the Stock Keeper is left unlocked, players can search the network, request items, and give their requests an Address to be sent to."
+		""
+		"If the Stock Keeper is locked, other players will not be able to access its UI. The Stock Keeper will still be able to accept Shopping Lists."
+	]
+	quest.0BBE6CADED48A971.quest_subtitle: "A Stock Ticker is used to request items from a Logistics Network."
+	quest.0C23D806E2E32342.quest_subtitle: "Decoration Block"
+	quest.0C8F501F6BDFFB92.quest_desc: ["Obtained by putting a Gold Ingot in a Rolling Mill."]
+	quest.0C8F501F6BDFFB92.quest_subtitle: "Crafting component."
+	quest.0D07BA73F633A641.quest_desc: [
+		"Once you find an ore vein place the Sample Drill. Once it has finished click it with the atlas. "
+		""
+		"Your Ore Vein Atlas now has all of the vein details, allowing you to filter with this vein. "
+	]
+	quest.0D11F4CFEADCA66D.quest_desc: [
+		""
+		"{ \"text\": \"Create Stuff 'N Additions\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"41A3DDA294728106\" } }"
+	]
+	quest.0D158BAE5A38798A.quest_desc: ["Allows the player to fly, move and swim faster. Works with water"]
+	quest.0D64DF0EB98C9690.quest_subtitle: "Decoration Block"
+	quest.0D66BC7C5944593E.quest_subtitle: "Decoration Block"
+	quest.0DCDD36966636D1E.quest_subtitle: "Decoration Block"
+	quest.0DFB345FC3022432.quest_desc: [
+		"{ \"text\": \"Create Interiors\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"4581823B7CB90873\" } }"
+		""
+		""
+		"Yes, you have to make all the furniture in every color :)"
+	]
+	quest.0DFB345FC3022432.title: "Create Interiors"
+	quest.0E5FC39E6C71A872.quest_desc: [
+		"A &6&oshaft&r&r can be used to connect two mechanical components such that the rotation of one rotates the other."
+		""
+		"When two mechanical components are connected to each other by a shaft, any &2rotational force&r provided to either component will be provided to the other component in addition to that &dspeed&r. As such, if both components provide stress, this can cause the machine to become overstressed."
+	]
+	quest.0E5FC39E6C71A872.quest_subtitle: "The shaft is a basic mechanical component in Create. "
+	quest.0E5FC39E6C71A872.title: "&l&6Shaft"
+	quest.0EE2E9EB6DC01E34.quest_subtitle: "The Precision Mechanism is one of many Crafting Components."
+	quest.1017233885BB0793.quest_desc: ["Using brass you are able to upgrade your copper backtank to a jetpack, using the pressurized air inside to propel yourself through the air."]
+	quest.103D729D5E2D57CA.quest_subtitle: "Decoration Block"
+	quest.113E1D3C37C63088.quest_desc: ["Obtained by putting a Gold Sheet in a Rolling Mill."]
+	quest.113E1D3C37C63088.quest_subtitle: "Crafting component."
+	quest.113EB654AC951E00.quest_subtitle: "Decoration Block"
+	quest.1149E806E09A2907.quest_subtitle: "Decoration Block"
+	quest.11F75DD040DB17D5.quest_subtitle: "Decoration Block"
+	quest.1238442EB5F11C85.quest_subtitle: "Decoration Block"
+	quest.135E27A19B935CD7.quest_desc: [
+		"Right-click the chain of a Chain Conveyor to set the frogport’s target, then place the frogport. Frogports can be placed up to 4 blocks to the side and down from their target chain."
+		""
+		"The frogport will only take packages that match its address. The address can be set by right-clicking the placed frogport or in it's UI. "
+		""
+		"The frogport will only send packages that don’t match its address unless its set to “only send packages” in its UI."
+	]
+	quest.135E27A19B935CD7.quest_subtitle: "Package Frogports are used to move Cardboard Packages from and to Chain Conveyors."
+	quest.13782C30B48A2E4F.quest_desc: ["&cStress&r is the amount of energy mechanical components need to run and is shared across all components that are connected together in a network; it is measured in Stress Units (SU). The &cstress&r requirement or production of a certain component can be seen by looking at it wearing Engineer's Goggles and the total &cstress&r of a network can be measured with a Stressometer."]
+	quest.13782C30B48A2E4F.title: "&cStress"
+	quest.138A8C0EFBD15ECD.quest_subtitle: "Decoration Block"
+	quest.147FC2959F9FC5F5.quest_desc: [
+		"&6Trains&r are &3&3Contraptions&r&r that travel on Train Tracks."
+		""
+		"Assembly"
+		"1) Place the track and right-click it with a station block. Place the station block near the track."
+		""
+		"2) Right click on the station and select \"Create Train\" to enter assembly mode (blue flag shown on station)."
+		""
+		"3) Place one or more Train Casings on the track where indicated with blue. The casings will turn into bogeys."
+		""
+		"4) When assembled, each bogey will automatically become coupled together as part of the train."
+		" "
+		"5) Place a Train Controls block facing the direction dictated by the station. Place a Seat or Blaze Burner behind the controls for the driver."
+		""
+		"6) Use Block Attachment Utilities such as Super Glue to connect all parts together (green highlight)."
+		""
+		"7) When finished, use the Station's interface to attempt to assemble the Train. If a Train fails to assemble, an error will be shown in the Station's interface. Common errors are detailed below."
+	]
+	quest.147FC2959F9FC5F5.quest_subtitle: "Train Casings are used for locomotive transportation."
+	quest.154E9FD4B949BE3B.quest_subtitle: "Decoration Block"
+	quest.15BDA3D9B6B28C8E.quest_subtitle: "Decoration Block"
+	quest.166E91F5D0498A1C.quest_subtitle: "Decoration Block"
+	quest.16A1D6FB8DB6A528.quest_subtitle: "Decoration Block"
+	quest.16CCD2BE50B84D2D.quest_desc: ["Tesla Tail delivers electric retaliation"]
+	quest.16D59B5EAA220E3B.quest_subtitle: "Decoration Block"
+	quest.16DB6ABA82040A72.quest_subtitle: "Decoration Block"
+	quest.177C0E37A35A14F4.quest_desc: [
+		"When Powered by kinetics:"
+		""
+		"Starts rotating the attached structure towards the current hour. If an independent second structure exists in front of the first one, it will serve as the minute hand."
+		""
+		"The Value Settings Screen can be accessed from the side of the block, and can be used to change the order of the hands or switch to a 24-hour reading resembling the Clock item."
+	]
+	quest.177C0E37A35A14F4.quest_subtitle: "The Clockwork Bearing is an advanced version of the Mechanical Bearing for rotating up to two clock hands according to the current in-game time."
+	quest.182EBAFAD48AA85E.quest_desc: [
+		"&n&l&aCreate Evolution&r&r&r is a Create-based modpack where your goal is to build complex machines, kinetic factories, and even massive trains using the power of &n&lCreate 6.0&r&r and its best addons. "
+		""
+		"You'll start small, but soon you'll be automating farms, powering entire systems, and building beautiful contraptions that move, mine, and craft for you."
+	]
+	quest.1837076B0EA3C11A.quest_desc: [
+		"A Mechanical Belt is a mechanical component that conveys rotation and moves items and entities."
+		""
+		"Placing a Belt requires at least two &6Shafts&r. Place the Belt by right-clicking on the first shaft and then right clicking the second. Regardless of the length, this only consumes one mechanical belt. Both shafts must face the same direction."
+		""
+		"A Mechanical Belt can be placed over any number of Shafts arranged horizontally, vertically, or diagonally (45° towards the y axis) in a single line, provided that no obstructions are present and that the total length is no longer than twenty blocks. The Mechanical Belt also require that the two shafts face the same direction."
+	]
+	quest.1876601DA32D8FFD.quest_desc: ["Increase the armor and the health of the wolf and gives him fire immunity"]
+	quest.191A2F855396BDCD.quest_desc: ["Automatically refills gadgets and armor that use fuel."]
+	quest.197AB0E07A40512F.quest_subtitle: "The Water Wheel is a source of rotational power. It generates Rotational Force when water flows over it."
+	quest.1A61ABEC34369F47.quest_desc: ["A gearshift that changes rotation direction unless powered"]
+	quest.1A860155658FC9FD.quest_subtitle: "Decoration Block"
+	quest.1B04A295850D0F00.quest_subtitle: "The Train Observer is used to detect passing Trains."
+	quest.1B65E8BE91A087DA.quest_desc: [
+		"After placing a Chain Conveyor, they can be connected to other Chain Conveyors by right-clicking them with a Chain. The selection can be cleared by right-clicking the Chain Conveyor again. "
+		""
+		"The maximum distance at which chain conveyors can be placed is 32 blocks, can add 8 blocks to the side if it is 32 blocks away."
+		""
+		"The maximum angle at which chain conveyors can connect with elevation difference is 45°, this allows an approximate ratio of 2 horizontal blocks to one vertical block. the maximum possible straight slope is 30L by 14H center to center."
+	]
+	quest.1B65E8BE91A087DA.quest_subtitle: "The Chain Conveyor is used to transport Cardboard Packages."
+	quest.1B7E32BFF923587C.quest_subtitle: "Decoration Block"
+	quest.1BD34B376E6E92F9.quest_subtitle: "Decoration Block"
+	quest.1C0C32B31CEBFFE7.title: "Placards"
+	quest.1C2A78D2E27BB4D4.quest_subtitle: "Decoration Block"
+	quest.1CB771DFCD8E6104.quest_subtitle: "Decoration Block"
+	quest.1D00D782B8F0B6D6.quest_desc: [
+		"The Mechanical Mixer is powered by an internal cogwheel, and will behave as one to any adjacent components, relaying and reversing rotation sideways."
+		""
+		"The Mixer requires a minimum rotational speed of 30 RPM from its power source to work. Mixers will process ingredients faster the more speed it is given."
+		""
+		"To work, a Mixer must be placed directly above a Basin, with a 1 block gap. When a valid recipe is inserted by throwing the ingredients in the Mixer, the Mixer will automatically combine the ingredients."
+	]
+	quest.1D00D782B8F0B6D6.quest_subtitle: "The Mechanical Mixer is a mechanical component that applies Mixing recipes and shapeless Crafting recipes to items in Basins."
+	quest.1D197B1919452187.quest_desc: ["A compact Redstone Link that adds wireless redstone to buttons, levers, and linked levers without using extra block space"]
+	quest.1DBA8DD396081924.quest_desc: ["The Interfaces must be placed facing each other at 1-2 blocks apart, one on a Contraption with Fluid Tanks and one stationary. A Fluid Pump is required to insert or extract liquid from the Contraption. To pump liquids to another tank, simply connect the stationary interface and the fluid tank with fluid pipes, although pumps are required to move the liquids."]
+	quest.1DBA8DD396081924.quest_subtitle: "The Portable Fluid Interface is used to insert or extract from the fluid inventory of a Contraption."
+	quest.1E01AC22D5903AD1.quest_desc: ["Hand cranks with a cogwheel installed. Handy for gear ratios and tight spaces"]
+	quest.1E7AEBE54E36EC20.quest_subtitle: "Decoration Block"
+	quest.1FA5F057BD19565D.quest_desc: [
+		"{ \"text\": \"Create Deco\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"55F4BB16DB93C01E\" } }"
+		""
+		"Yes, you have to craft all the decorations :)"
+	]
+	quest.1FDBB75ECD39FB24.quest_desc: [
+		"The Item Drain can hold up to 1500mb of fluid at a time. A Fluid Pump is needed to extract the fluid."
+		""
+		"A Basin will automatically deposit output fluids into an Item Drain placed near it."
+	]
+	quest.1FDBB75ECD39FB24.quest_subtitle: "The Item Drain drains fluid from items such as buckets and bottles inserted onto it."
+	quest.200C7DCA8C9775E8.quest_subtitle: "Decoration Block"
+	quest.205F96BCE655BF79.quest_subtitle: "Decoration Block"
+	quest.212E674A67684837.quest_subtitle: "Decoration Block"
+	quest.215D766150B54B17.quest_desc: ["Low current"]
+	quest.218D2983736284D7.quest_desc: [
+		"Schematics can be used in the Schematicannon or Deployers. Before use, a Schematic's coordinates must be selected by right clicking and adjusting the position with the controls on screen. Shift right click to open an interface for entering exact Coordinates."
+		""
+		"Right click two blocks with the Schematic And Quill to select the area to be copied to the schematic. Right click again to name, save, and/or upload the schematic."
+		""
+		"Saving the Schematic uploads it to the schematics file, allowing the Schematic And Quill to be used again. Save and Upload makes the Schematic And Quill usable in a Schematicannon or Deployer without the need of a Schematic Table."
+		""
+		"Shift right click to remove the selection. Hold ctrl to highlight a block in midair and Scroll to adjust the distance. Once two blocks are selected, look at the selection's faces and ctrl-scroll to adjust the size."
+		""
+		"If a Schematic is saved, it can be copied onto an Empty Schematic with a Schematic Table. This can be done across worlds."
+	]
+	quest.218D2983736284D7.title: "Schematics"
+	quest.2190A7DE1035B4A3.quest_desc: ["Right click a Ghast with an empty Chunk Loader to capture it."]
+	quest.2199F0DE2FBE29E3.quest_desc: ["Automatically transform Cutting Board recipes that uses knife into Sawing recipes."]
+	quest.21A830CC8DAD6566.quest_desc: [
+		"Right-click a Train Track, then place the Station within 15 blocks of the track. It can only create Trains if placed on a straight Track, and Bogeys may only be placed on a 3 block long straight track."
+		""
+		"In the interface, the Station can be named; these names are how non-player conducted Trains will identify stations. A conductor cannot be instructed to navigate to a station that is named the same as the station they are currently at, and will otherwise choose the closest accessible station out of multiple stations with the same name."
+		""
+		"The name will also show up on a Map if it is used on the station, similarly to Banners."
+	]
+	quest.21A830CC8DAD6566.quest_subtitle: "Train Stations are used to create, disassemble, and guide Trains."
+	quest.21B40BEC30B40491.quest_desc: [
+		"While held, funnels prevent the player from accessing inventories, instead placing them. Sneak right clicking with a Funnel places it in input mode."
+		""
+		"Using a Wrench on the funnel switches it between input and output mode. Redstone can be applied to stop the funnel from inputting or outputting. Right-clicking a funnel on a Mechanical Belt causes it to extend one block forward."
+	]
+	quest.21B40BEC30B40491.quest_subtitle: "The Andesite Funnel is used to extract or insert materials into inventories, similar in nature to the Brass Funnel."
+	quest.21B40BEC30B40491.title: "Funnel"
+	quest.2224562C0A197981.quest_desc: [
+		"&l<< General >>&r"
+		"&3&l<< Automation >>&r&r"
+		"&5&l<< Decoration >>&r&r"
+		"&2&l<< Utilities >>&r&r"
+		"&4&l<< Vehicles >>&r&r"
+		""
+		"&a&lCreate Evolution&r&r"
+		""
+		"&l&n&4BUGGED, DON'T CRAFT&r&r&r"
+	]
+	quest.224B05FA6B4DDAC3.quest_subtitle: "Decoration Block"
+	quest.22A7A43271207EDE.quest_desc: ["Create a Train with at least 6 Carriages"]
+	quest.22AC3C79141AB3FC.quest_desc: ["Obtained by putting an Electrum Sheet in a Rolling Mill."]
+	quest.22AC3C79141AB3FC.quest_subtitle: "Crafting component."
+	quest.22EADF4D0392DDBF.quest_subtitle: "Decoration Block"
+	quest.23A9A2D399A7BF94.quest_desc: [
+		"The Elevator Pulley moves much like the Rope Pulley and shares certain functionalities. Unlike the Rope Pulley, it can phase through blocks, and will not turn back into blocks unless the Pulley is right-clicked."
+		""
+		"An Elevator Pulley requires a single horizontal Redstone Contact to be on the contraption in order to assemble. If more than one is added, the Elevator will not assemble. If either of these conditions are not met, a corresponding error message will be displayed while looking at the Elevator Pulley."
+	]
+	quest.23A9A2D399A7BF94.quest_subtitle: "An Elevator Pulley is a Contraption useful for creating multi-floor elevators easily."
+	quest.24CFA0022432887E.quest_desc: [
+		"When placed by the player, the Threshold Switch will attempt to orient itself toward an adjacent inventory. If multiple or no inventories are present, the Threshold Switch may orient itself toward the player and can be adjusted as normal using the Wrench. At present, it cannot be oriented vertically."
+		""
+		"Item thresholds can be set to determine when the redstone signal turns on or off. When the Switch is first placed, it stays off until it reaches 75% inventory, then stays on until it reaches 25% inventory."
+		""
+		"The chest icon represents how full the inventory is, as well as the current signal state (on/off) depending on which lane the chest icon is in. The arrows represent inventory thresholds, illustrated by the chest icon switching lanes upon reaching the arrow."
+		""
+		"The signal can be inverted by clicking the button showing two opposing arrows next to the lower threshold bar."
+	]
+	quest.24CFA0022432887E.quest_subtitle: "The Threshold Switch measures how full an inventory is and can emit a Redstone signal at adjustable thresholds."
+	quest.24DDED464AE48E05.quest_subtitle: "Reverses outgoing Rotational Force when a Redstone signal is applied."
+	quest.24EF403EFD9364EA.quest_subtitle: "Decoration Block"
+	quest.2580602D7B567F11.quest_desc: [""]
+	quest.261ABBDC3DABD8B3.quest_desc: ["A clutch that is only coupled if the input spins in the correct direction as configured"]
+	quest.266333887C50549A.quest_subtitle: "Decoration Block"
+	quest.26FC1ECA5BD96A5A.quest_subtitle: "Decoration Block"
+	quest.2714522D47F8DF76.quest_subtitle: "Decoration Block"
+	quest.295355BB9EAD84CE.quest_subtitle: "Decoration Block"
+	quest.2A1672C12095B77D.quest_desc: ["When powered, emits one short redstone pulse after a specified delay. The delay can be set in its Value Settings Screen accessed by holding right-click. It can be set to delay from 2 ticks to 60 minutes. The delay can also be copied and pasted onto other repeaters or Pulse Extenders by using a Clipboard."]
+	quest.2A1672C12095B77D.quest_subtitle: "Sends a pulse after delaying for a specified time."
+	quest.2A404708E175235F.quest_desc: [
+		"Fluids can be stored and extracted from fluid tanks via Fluid Pipe. The fluid pipes can be placed on any face of the fluid tank: top, bottom, or sides. The window of a tank can be toggled with a Wrench."
+		""
+		"The direction of flow in the fluid pipe indicates whether fluids will be put into the tank or extracted from the tank; if fluid is flowing towards the tank, the fluid will be stored in the tank. Likewise, if a fluid pipe is flowing away from the tank (via Mechanical Pump), then fluid from the tank will be extracted into that pipe."
+	]
+	quest.2A404708E175235F.quest_subtitle: "The Fluid Tank is a fluid storage mechanism that can store up to 8 buckets of fluid per block."
+	quest.2A6ECCE28B9C64FB.quest_desc: ["An aerial brass companion that follows the player if they hava a controller."]
+	quest.2ADDA74C73C08DB2.quest_desc: ["A gearbox where the rotation direction of all 4 sides are independently configurable"]
+	quest.2AF85A5EE9A8CCBA.quest_desc: ["A clutch that is only coupled if the input RPM is faster than a configurable threshold"]
+	quest.2B3A70E34CB0CE21.quest_desc: ["Automatically refills gadgets and armor that use fuel."]
+	quest.2BCD965B53AA7702.quest_subtitle: "Decoration Block"
+	quest.2C1CBD078BDBA583.quest_desc: ["The lever emits a redstone signal with an adjustable strength. Right click to make it higher, shift right click to make it lower. The current signal strength can be viewed by looking at the lever while wearing Engineer's Goggles."]
+	quest.2C1CBD078BDBA583.quest_subtitle: "The Analog Lever is used to emit a variable signal via player input."
+	quest.2CD70FCC8B119D7A.quest_desc: ["The Brown arrow symbols on the pump indicate the direction of flow. The flow direction can be changed by using a Wrench. When a wrench is used, the entire valve will appear to have rotated 180 degrees. The brown directional arrows will appear on the other side of the pump's gear."]
+	quest.2CD70FCC8B119D7A.quest_subtitle: "Mechanical Pumps will move fluid in only one direction at a time."
+	quest.2D5881A96D74E6CE.quest_subtitle: "Decoration Block"
+	quest.2DDEE427631057EE.quest_subtitle: "Decoration Block"
+	quest.2E04E637DF99BB5A.quest_subtitle: "Decoration Block"
+	quest.2E2AE972B1AABC41.quest_subtitle: "Decoration Block"
+	quest.2E8B8DBE61162084.quest_desc: [
+		"They can be filtered to only allow certain items through, and be stopped with a redstone signal. Unlike funnels, they can insert and extract at the same time, but can only function vertically."
+		""
+		"When directly below an inventory, the Filter slot doubles as a Value Settings diode, much like the Brass Funnel. The Chute can be adjusted to extract up to or exactly a set amount of items. The Value Settings of a Smart Chute will be saved even when the inventory above is destroyed, though this has no effect on the Chute's behavior when not under an inventory."
+	]
+	quest.2E8B8DBE61162084.quest_subtitle: "Smart Chutes behave similarly to Brass Funnels."
+	quest.2EEEC66CD4A82F71.quest_desc: ["Increase the armor of the wolf"]
+	quest.2F0B0D4401AA455E.quest_desc: [
+		"A Wrench can be used to give the tunnel windows."
+		""
+		"The Tunnel does not stop items on the belt from being processed by an Encased Fan, but does stop the airflow from going beyond the belt."
+		""
+		"Andesite Tunnels can also be used to separate single items from passing stacks to side outputs."
+	]
+	quest.2F0B0D4401AA455E.quest_subtitle: "A decorative Tunnel for Mechanical Belts."
+	quest.2F0B0D4401AA455E.title: "Tunnel"
+	quest.2F6B432512FA2A65.quest_desc: ["Attach to any inventory to expand its surface area. Great for access in tight spaces and smart setups with threshold switches."]
+	quest.2F7927F6017F4F61.quest_subtitle: "Decoration Block"
+	quest.2FF2B3FE18ABCB2D.quest_desc: ["Mounted Light emits illumination"]
+	quest.302D29E43E9C9A94.quest_desc: [
+		"When placed adjacent to any inventory, Packagers can create Cardboard Packages from the inventory they’re attached to. The process does not require extra materials."
+		""
+		"When powered with a redstone signal, the packager attempts to fill the package as much as possible. A Cardboard Package has 9 slots of inventory. Placing a written sign on the Packager labels the created Cardboard Package with an address to be sent to."
+	]
+	quest.302D29E43E9C9A94.quest_subtitle: "The Packager is used to create Cardboard Packages."
+	quest.30536FC9230A0F07.quest_desc: [
+		""
+		"{ \"text\": \"Create Recycle Everything\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"648B1D6ACDC7A6F2\" } }"
+	]
+	quest.3087A48BAF370918.quest_subtitle: "Decoration Block"
+	quest.30A84C6A54BD336E.quest_desc: [
+		"A stationary Mechanical Drill will break blocks in the block in front of it with a time in seconds of (45 x Hardness)/RPM and will hurt entities in an area around it."
+		""
+		"A Mechanical Drill moved by &3Contraptions&r will break blocks and damage entities with which it collides without needing a direct supply of Rotational Force."
+		""
+		"The time it takes for a Mechanical Drill to break a block is based on the Contraption's speed and the block's Hardness value. The damage dealt to entities is also based on the Contraption's speed."
+	]
+	quest.30A84C6A54BD336E.quest_subtitle: "The Mechanical Drill is a block used to break blocks."
+	quest.30DD5E8D2F10797B.quest_subtitle: "Decoration Block"
+	quest.318E6E97C7B24074.quest_subtitle: "Decoration Block"
+	quest.31BE1CBEE49C518D.quest_desc: [
+		"The Sprinkler is a block which, when provided with a fluid using a pipe, will distribute it in a small area below."
+		"Different fluids can have different effects."
+		""
+		"-Lava applies a small amount of fire damage to entities below"
+		"-Water makes the area below wet, making the world think it's raining there."
+		"-Potions apply their affect for a short duration to entities below"
+		"-Liquid Fertilizer, applies a bonemeal affect to blocks."
+	]
+	quest.3218D5377A9D9373.quest_subtitle: "Decoration Block"
+	quest.32543D43C10B908A.quest_subtitle: "Decoration Block"
+	quest.343CBD6F1DF829A4.quest_subtitle: "Decoration Block"
+	quest.3484F6F4BA8833A3.quest_subtitle: "Decoration Block"
+	quest.3495F5EFD3BB85A5.quest_subtitle: "Decoration Block"
+	quest.350F81A0F8E205A8.quest_subtitle: "Decoration Block"
+	quest.3562111D841CF498.quest_desc: [
+		"The Sequenced Gearshift can be given up to 5 commands at a time. Each command can be adjusted by hovering over them and scrolling in the interface."
+		""
+		"The first column consists of the commands Turn by angle, Turn by Piston, Timed Delay, Await New Redstone Pulse, and End. The first two are simply different measurements of rotation, the third makes the Gearshift wait before proceeding to the next command, while the fourth stops the sequence until the Gearshift receives another pulse."
+		""
+		"The second column adjusts the measurements for each command."
+		""
+		"The third column adjusts speed and direction."
+	]
+	quest.3562111D841CF498.quest_subtitle: "The Sequenced Gearshift allows finer control over Rotational power, allowing multiple changes to the rotation over a period of time."
+	quest.35639D4A6DDF6FF9.quest_desc: ["When the Clutch is not activated, it will transfer rotation like a Shaft. When it is activated, it will stop transferring rotation."]
+	quest.35639D4A6DDF6FF9.quest_subtitle: "Stops outgoing rotation when a redstone signal is applied."
+	quest.35895F3FBB5729CC.quest_subtitle: "Decoration Block"
+	quest.35C37231C1C86294.quest_desc: [
+		"Super Glue has two ways to be used: Block by Block Mode and Area Mode. You can mix both methods on the same contraption."
+		""
+		"Every time you use the glue, it loses one durability point. You can enchant it with Unbreaking and Mending to make it last longer."
+		""
+		"In Block by Block Mode, the glue works like a Slimeball. Right-clicking a Linear or Radial Chassis applies glue to one face, letting you attach other blocks. To remove the glue from a chassis, sneak and right-click with an empty hand."
+		""
+		"In Area Mode, you can glue a group of blocks that are already placed. Start by right-clicking one corner of the section, then move to the opposite corner. A green box will show the selected area. Right-click again to glue the blocks. If you want to cancel, sneak and right-click. The second corner can be up to 24 blocks away, and the total volume can be up to 2312 blocks. No matter how big the selection is, it only uses one durability point. Overlapping glued areas will merge while keeping their shape. You can’t select the face of a chassis in Area Mode—it will switch to Block by Block Mode instead. To avoid this, click the side of the chassis instead."
+	]
+	quest.35C37231C1C86294.quest_subtitle: "Super Glue holds structures in &3Contraptions&r together."
+	quest.35C37231C1C86294.title: "&aSuper Glue"
+	quest.35DCDAD0D682D173.quest_desc: [
+		""
+		"{ \"text\": \"Create Goggles\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7B9EE1A765FB668A\" } }"
+	]
+	quest.35F24F6E403AADA1.quest_desc: ["A gearbox with shafts on all 6 sides. Conceptually uses the same internal mechanism as Parallel Gearbox, so top and bottom spins at half speed"]
+	quest.3617DE87C4E1BCB9.quest_desc: ["The Hand Crank generates a small amount of &aRotational Force&r through player interaction."]
+	quest.365991A48CDEC367.quest_subtitle: "Decoration Block"
+	quest.36823A164BAC5DAB.quest_subtitle: "Decoration Block"
+	quest.36C12A39A071A6E2.quest_desc: ["Mob Radar highlights nearby hostiles"]
+	quest.376B7DE621CAB6FB.quest_subtitle: "Decoration Block"
+	quest.3885C5AF41E9AC61.quest_subtitle: "Decoration Block"
+	quest.38AD5F8E550EAE93.quest_subtitle: "Decoration Block"
+	quest.38CDA0888E1222A5.quest_subtitle: "Decoration Block"
+	quest.38E9C4DB82B1279A.quest_desc: [
+		"While stationary, certain items can be applied to the block's filter. If it has a filter, it will only affect that contraption actor. If powered with a redstone signal before and while it is assembled, the contraption actors will start out disabled. Keep in mind that redstone and levers assembled on &3Contraptions&r have no effect."
+		""
+		"While on an assembled Contraption, Contraption Controls can be right-clicked to enable and disable certain Contraption Actors."
+	]
+	quest.38E9C4DB82B1279A.quest_subtitle: "Contraption Controls are used to control Contraption Actors."
+	quest.39124F73B82400F4.quest_desc: ["Converts rotational energy from Create machines into FE at approximately 75% efficiency, allowing energy feedback."]
+	quest.3942693AC85D4BA5.quest_subtitle: "Decoration Block"
+	quest.397463A72646B6E1.quest_subtitle: "Decoration Block"
+	quest.398299220A1A3895.quest_subtitle: "Decoration Block"
+	quest.39B1210D4B069FD6.quest_subtitle: "Decoration Block"
+	quest.39C4C92457767F18.quest_subtitle: "Decoration Block"
+	quest.3A2633B6030BBC52.quest_desc: ["While worn, the Engineer's Goggles will show the stress impact of the viewed machine while it is running. They will also give numbers and highlight the current rotation when looking at a Stressometer or Speedometer. Additionally, they show how much fluid is in a tank along with the total storage capacity of the tank."]
+	quest.3A2633B6030BBC52.quest_subtitle: "Engineer's Goggles are a wearable item that allow the user to see more details about placed machines."
+	quest.3A60017A8CE7DCC4.quest_subtitle: "Decoration Block"
+	quest.3AE1748998242726.quest_desc: [
+		""
+		"{ \"text\": \"Create Bells and Whistles\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"61F76D3FF8262A54\" } }"
+	]
+	quest.3B13D36A4F35C461.quest_subtitle: "Decoration Block"
+	quest.3B73F2EBCCD1884C.quest_desc: ["Automatically refills gadgets and armor that use water."]
+	quest.3C2A896C6CD20F37.quest_subtitle: "Decoration Block"
+	quest.3C6E18AC535941AB.quest_desc: [
+		"Click a Stock Link with the Factory Gauge to link it to that network. Up to 4 Factory Gauges can be placed in one block."
+		""
+		"The Factory Gauge can be set to monitor an item by either putting the item in its Filter slot or setting the item in the UI. After the item is set, the main UI becomes available."
+		""
+		"An Address to send the requested package to can be set in the UI. This allows the package to be sorted to the proper location. An expiration time for Promises can be set."
+		""
+		"The UI displays the storage level set in the Value Settings Screen and the amount of open Promises. Value Settings Screen Hold right click to open the Value Settings Screen and adjust the amount of the item to maintain in storage. This can be set between any amount (*) or up to 100 items or stacks."
+	]
+	quest.3C6E18AC535941AB.quest_subtitle: "The Factory Gauge is used to send requests through a Logistics Network to maintain an amount of an item in the linked storage."
+	quest.3C7E5C34E73D540A.quest_subtitle: "Decoration Block"
+	quest.3CA5DFF1105281D6.quest_desc: ["A multiblock energy storage device for FE—used to buffer or store power for later use or smoothing out fluctuations."]
+	quest.3CBCC5392095BA97.quest_subtitle: "Decoration Block"
+	quest.3CF4E2C7995F6550.quest_desc: [
+		""
+		"{ \"text\": \"Create Connected\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3CF4E2C7995F6550\" } }"
+	]
+	quest.3E2F2B5AC8E36B91.quest_subtitle: "Decoration Block"
+	quest.3EE5BE3E543ABBD6.quest_subtitle: "Decoration Block"
+	quest.3EF7DE98852E959C.quest_subtitle: "Decoration Block"
+	quest.3F07EDD7B6338C36.quest_subtitle: "Decoration Block"
+	quest.4057912E322E9DBD.quest_subtitle: "Decoration Block"
+	quest.40E750430BD7FD79.quest_desc: [
+		""
+		"{ \"text\": \"Create New Furnitures\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"40E750430BD7FD79\" } }"
+	]
+	quest.40F8FF1E85694FD4.quest_desc: ["Obtained by putting a Copper Sheet in a Rolling Mill."]
+	quest.40F8FF1E85694FD4.quest_subtitle: "Crafting component."
+	quest.4181323BF72047A9.quest_desc: [
+		"Right-click a valid conductor with a schedule to give it to them. A conductor must either be a mob Seated directly in front of Train Controls on an assembled Train or a Blaze Burner positioned similarly."
+		""
+		"3 types of commands can be added."
+		""
+		"&nTravel to Station&r - Navigate to a specified Train Station."
+		"&nUpdate Schedule Title&r - Name of route as displayed by the Train Station summary in the Display Link."
+		"&nLimit Max Speed &r- Change max speed when traveling to a station."
+	]
+	quest.4181323BF72047A9.quest_subtitle: "Train Schedules are used to instruct non-player Train conductors."
+	quest.41E21358995A0078.quest_desc: ["Regenerative Casing slowly heals the wolf over time"]
+	quest.41E9AE1746036791.quest_subtitle: "Decoration Block"
+	quest.42195C45933ACA1E.quest_desc: ["Central Kitchen is a mod offering more tools and methods to automate food processing for other mods in Create."]
+	quest.421EA2CE61003DA1.quest_desc: ["Allows the player to fly, move and swim faster. Works with fuel."]
+	quest.4266BF7FCE3B4330.quest_desc: [
+		"The Cogwheel is a basic mechanical component in Create that relays rotation."
+		""
+		"The Large Cogwheel is a larger variant of the cogwheel that can relay rotation around corners and power Rotation Speed Controllers."
+		""
+		"Cogwheels have three main methods of interlocking:"
+		""
+		"- Two Cogwheels interlock when placed next to each other (not diagonally) and facing the same direction. When rotational force is provided to one of the cogwheels, the force will be provided to the other Cogwheel at the same speed but in the opposite direction."
+		""
+		"-Two Large Cogwheels interlock when placed perpendicular to each other, effectively changing its axis and direction, but not its speed."
+		""
+		"-A Cogwheel and a Large Cogwheel interlock when placed diagonally to each other and facing the same direction. The Large Cogwheel will rotate at half the speed of the Cogwheel."
+	]
+	quest.4266BF7FCE3B4330.title: "Cogwheels"
+	quest.4272553A76B98C8A.quest_subtitle: "Decoration Block"
+	quest.4279B2C4BD52ED14.quest_subtitle: "Decoration Block"
+	quest.4383C171599FFDEC.quest_desc: [
+		""
+		"{ \"text\": \"Create Teleporters\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7DBD8E66451BD4DA\" } }"
+	]
+	quest.43902B53F47A8770.quest_subtitle: "Crafting component."
+	quest.439DF3FDD2E418EA.quest_subtitle: "Decoration Block"
+	quest.43D5364C7603F129.quest_desc: [
+		"The Slicer is a machine similar to the Mechanical Mixer or Mechanical Press. It automatically registers all cutting recipes from Farmer's Delight. In that sense, it is an automatic Cutting Board."
+		""
+		"In order to use it, the correct tool has to be placed into the machine, using Right-Click. By default, only knives and axes are allowed."
+	]
+	quest.43E4EE94BB396A7C.quest_desc: ["A crafting machine used to shape rods and wires, essential for electrical component construction."]
+	quest.449AB1FA8A928BF2.quest_desc: [
+		""
+		"{ \"text\": \"Create Mechanical Companion\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7655E21D5CFB174C\" } }"
+	]
+	quest.4505622C1471A71F.quest_subtitle: "Decoration Block"
+	quest.4512B97451C2221F.quest_desc: ["The Mechanical Arm can take or deposit items from various blocks within a 5 block radius of where it is placed. A placed Mechanical Arm's selected blocks can be viewed by hovering over it with a Wrench. The Mechanical Arm is capable of transferring up to a stack of items at once."]
+	quest.4512B97451C2221F.quest_subtitle: "The Mechanical Arm is a block used to transfer items."
+	quest.457D2B870376D2FE.quest_subtitle: "Decoration Block"
+	quest.45BA5B8A785E1B82.quest_desc: [
+		"Using a Wrench on a component will rotate the component around the face with which you interacted."
+		""
+		"Using a Wrench on a component, redstone component, rail or vanilla rail variant will dismantle it and place it in your inventory. Any block which can be rotated or otherwise interacted with using right click must be dismantled while sneaking."
+		""
+		"Hovering over certain configurable components will allow configuration by scrolling."
+		""
+		"For certain components such as the Linear Chassis, ctrl can be held to configure all connected components at once."
+	]
+	quest.45BA5B8A785E1B82.quest_subtitle: "The Wrench is a tool used to rotate, dismantle and configure components"
+	quest.45D1E4AD19D56356.quest_subtitle: "Decoration Block"
+	quest.45D5802C64FBAC40.quest_subtitle: "Decoration Block"
+	quest.46004D01A142777E.quest_subtitle: "Smart Fluid Pipes can be used to allow only a certain liquid to pass through them."
+	quest.4623694A2DBB1542.quest_subtitle: "Decoration Block"
+	quest.46AF7E8C18D4F99F.quest_subtitle: "Decoration Block"
+	quest.46BBBC2AE23D9E77.quest_subtitle: "Decoration Block"
+	quest.46C99C4ABD414586.quest_subtitle: "Decoration Block"
+	quest.47745C8FF94FF640.quest_subtitle: "Decoration Block"
+	quest.482B7634F42B4D71.quest_subtitle: "Decoration Block"
+	quest.48604F54874176D0.quest_subtitle: "Decoration Block"
+	quest.4861419A7B1821DE.quest_subtitle: "Decoration Block"
+	quest.489B3BC42C93DE24.quest_subtitle: "Decoration Block"
+	quest.4905CD63121F13EA.quest_desc: ["Automatically refills gadgets and armor that use fuel."]
+	quest.4941F57A0BC50DE6.quest_desc: ["Leave a Train Seat over 5000 blocks away from where you started travelling"]
+	quest.49603BFCDB242BC2.title: "Decals"
+	quest.497B68AABAA5281A.quest_subtitle: "Decoration Block"
+	quest.4A22534045841AE4.quest_desc: ["Low current"]
+	quest.4A47E558AD90EB64.quest_desc: ["Provides an interface to access two inventories simultaneously. Also comes with filter slots to quickly sort incoming items."]
+	quest.4A7F96E62A5845C5.quest_desc: [
+		"Mechanical Pistons are a Contraption that will collide with unmovable blocks."
+		""
+		"To extend, the Piston must have Piston Extension Poles at the end as well as Rotational power. The maximum extension pole length is 64 blocks, and this can be changed in the Config."
+		""
+		"When the rotation is reversed, the piston will retract. The end must be made sticky with a Slimeball to bring the pushed blocks back with it."
+	]
+	quest.4A7F96E62A5845C5.quest_subtitle: "The Mechanical Piston is a piston that can push &3Contraptions&r when powered with Rotational Power."
+	quest.4B25616E0908ABB5.quest_subtitle: "Decoration Block"
+	quest.4B4E27C7DF1C753A.quest_subtitle: "Decoration Block"
+	quest.4B976C143EDA4317.quest_desc: [
+		"Casings are blocks used throughout many crafting recipes in Create, as well as for decoration and aesthetic purposes."
+		""
+		"There are four types of Casings: Andesite Casings are mainly used in basic &3Contraptions&r."
+		""
+		"Casings can only be crafted through physically applying a valid alloy or ingot to any Stripped variant of Log or Wood. The logs will convert themselves into the casing."
+		""
+		"Mechanical Belts, Shafts, and Cogwheels can be encased in most casings, creating a decoration around the encased block. Copper casings, however, can be used only on Fluid Pipes. Likewise, a fluid pipe will not accept any other kind of casing."
+	]
+	quest.4B976C143EDA4317.title: "&l&6Andesite Casing"
+	quest.4BB13C80196FD034.quest_desc: [
+		"&l&6Create&r&r is a highly versatile and visually engaging mod for Minecraft that adds a wide range of mechanical components and automation tools. Unlike traditional tech mods, &6&lCreate&r&r focuses on kinetic power, allowing players to build complex machines using gears, shafts, belts, and rotating mechanisms. From automatic farms and item sorters to moving &3&lContraptions&r&r and trains, the mod enables creativity through motion and engineering principles."
+		""
+		"One of the standout features of Create is the in-game tutorial system known as &n&oPonder&r&r. By holding the &nW&r key while hovering over a modded item in the inventory, players can view animated demonstrations that explain how the item works. Ponder makes learning the mod both intuitive and immersive, turning the process of understanding complex mechanics into an enjoyable experience that blends seamlessly with gameplay."
+	]
+	quest.4BB13C80196FD034.quest_subtitle: "Create"
+	quest.4BB13C80196FD034.title: "&l&6Create"
+	quest.4BE8715B5216E26F.quest_subtitle: "Crafting component."
+	quest.4C7CD3858A2BE870.quest_desc: [
+		"The Mechanical Press is a mechanical component that applies Pressing, Packing, and Compacting recipes to items below it. It is used to press Ingots into Sheets, which are important ingredients for higher-level components."
+		""
+		"The Mechanical Press is powered by an internal Shaft, accessed from two opposite sides. Much like Shafts, Presses will relay rotation along their axis. It processes items faster when it receives faster &arotational power&r."
+	]
+	quest.4CAC3786D1E665E1.quest_subtitle: "Decoration Block"
+	quest.4D67423B3653A3E6.quest_subtitle: "Decoration Block"
+	quest.4D927A321278CF28.quest_desc: ["A machine that extracts infinite underground ores when placed within a chunk that contains a vein. It must be fitted with a mechanical drill and powered with at least 30 RPM of rotational force (higher speeds increase production rate). The extracted raw ores are output using funnels and the machine auto‑stops at 16 internal units."]
+	quest.4E5C6F23628A9982.quest_desc: ["Encased chain drives may be placed side by side either vertically or horizontally to form a chain passing rotational power among all the blocks. The blocks must touch on their sides (not axis to side) and be in a single straight line to form a chain. The axes of the encased chain drives may be all parallel or blocks can be rotated to orient the axis perpendicularly. Encased chain drives can also pass &arotational power&r through their rotating axis, but this is not a continuation of the same chain."]
+	quest.4E5C6F23628A9982.quest_subtitle: "The Encased Chain Drive is a block that can transfer rotation much like the Mechanical Belt."
+	quest.4EBBEFC2579A8440.quest_subtitle: "Decoration Block"
+	quest.4EC20D5D0EEC1DF7.quest_desc: [
+		""
+		"{ \"text\": \"Hand Crank\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3617DE87C4E1BCB9\" } }"
+	]
+	quest.4EC499B88FBFA01C.quest_desc: ["Stores kinetic stress for later use. Retains charge in item form to enable long-distance energy transport. Battery capacity, RPM at discharge and stress impact values are all configurable."]
+	quest.4F1FA866A2F510A1.quest_desc: ["Obtained by putting an Electrum Ingot in a Rolling Mill."]
+	quest.4F1FA866A2F510A1.quest_subtitle: "Crafting component."
+	quest.4F2F6E31C38DA17F.quest_desc: ["Automatically refills gadgets and armor that use water."]
+	quest.4F38ABDB12AD7680.quest_desc: [
+		"When held, the Extendo Grip increases the player's reach by 4 blocks and increases knockback. When held in the offhand, these bonuses are retained."
+		""
+		"When the Extendo Grip is used to break blocks, place blocks, or hit mobs, it will lose durability regardless of whether it's in the main or offhand unless used in conjunction with a filled Copper Backtank and Netherite Backtank, in which case the tank's air is used instead."
+		""
+		"Much like super glue and sandpaper, it can be enchanted with unbreaking and mending books."
+	]
+	quest.4F3D30ADFE877038.quest_desc: [
+		""
+		"{ \"text\": \"Create\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"4BB13C80196FD034\" } }"
+	]
+	quest.4FCCEB8B6A6AA643.quest_subtitle: "Crafting component."
+	quest.504757B76E9743CB.quest_subtitle: "Decoration Block"
+	quest.50CE0BD7B0BC4017.quest_desc: ["Fluid Valves can be switched between open and closed by providing Rotational Force to the side. This is often done with a Valve Handle or Gearshift. A set of directional arrows on the side of the valve will also rotate to indicate whether the valve is open or closed."]
+	quest.50CE0BD7B0BC4017.quest_subtitle: "Fluid valves can be used to close or open the flow in a pipe."
+	quest.518BE9C73EEA15E8.quest_subtitle: "Decoration Block"
+	quest.51CCB7ACFD7B45F1.quest_desc: [""]
+	quest.51CCB7ACFD7B45F1.quest_subtitle: "Brass Casings are used in more advanced machines."
+	quest.51D077F9C830AA69.quest_subtitle: "Decoration Block"
+	quest.525B3ED31D6C1C95.quest_subtitle: "Decoration Block"
+	quest.52EEC531B25E99CB.quest_desc: [
+		""
+		"{ \"text\": \"Create Trading Floor\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5856137738C5229F\" } }"
+	]
+	quest.53C002F2ABE538B0.quest_subtitle: "Decoration Block"
+	quest.53C0234C053BF0CF.quest_desc: [
+		"Place a Stock Link to start a new Logistics Network. Right-click a placed Stock Link before placement to share that link’s network. Place the link on a Packager to connect the packager’s connected inventory to the network."
+		""
+		"Stock Links have no range limitations, but the chunk they’re in must be loaded in order to be seen by the network."
+		""
+		"Stock Links can receive and transmit requests through the Logistics Network."
+	]
+	quest.53C0234C053BF0CF.quest_subtitle: "The Stock Link is used to connect Packagers to Logistics Networks."
+	quest.53E4FA4FC288F2C4.quest_subtitle: "Decoration Block"
+	quest.541F19F64E5106E5.quest_desc: [
+		"The Pulse Timer sends a redstone signal repeatedly with a set amount of time between each pulse. It can be disabled by powering it with a redstone signal."
+		""
+		"The interval can be set in its Value Settings Screen accessed by holding right-click. The delay can be set between 2 ticks and 60 minutes. The settings can also be copied and pasted to other Pulse Timers, Pulse Repeaters, or Pulse Extenders by using a Clipboard."
+	]
+	quest.541F19F64E5106E5.quest_subtitle: "The Pulse Timer is used to pulse repeatedly at a set interval."
+	quest.5452569B53AF9228.quest_subtitle: "Decoration Block"
+	quest.54589F10802DFE16.quest_desc: ["A clutch that is uncoupled unless powered"]
+	quest.545EE18B03F3A125.quest_desc: [
+		""
+		"{ \"text\": \"Create Jetpacks\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"491A4EA9E2AE2783\" } }"
+	]
+	quest.546C27255A22817C.quest_desc: ["Enables advanced mobility: Quantum Drive allows short-range teleportation."]
+	quest.55BED81D460DED5C.quest_desc: [
+		""
+		"{ \"text\": \"Create Love and War\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"40295A58589A7250\" } }"
+	]
+	quest.55CB7F7C1F982DBF.quest_desc: [
+		"The wand has a range of 50 blocks."
+		""
+		"Shift right click to adjust the wand's settings. It can be set to \"Mirror Once, Rectangular, or Octagonal,\" and told what axis to mirror along."
+		""
+		"Right click on the ground to place the wand. Right click again to place it elsewhere. While on the Mirror Once or Rectangular settings, the orientation can also be adjusted in-world. Right click on the air or remove the Wand from the hotbar to remove the wand from the world."
+		""
+		"Place or destroy blocks around the wand to have it mirror the action to the other side(s). Placing takes the appropriate blocks from the inventory, and destroying spawns all the items at the block destroyed by the player."
+	]
+	quest.55CB7F7C1F982DBF.quest_subtitle: "The Wand Of Symmetry is a helpful building tool that mirrors blocks placed."
+	quest.55F444C86FD5516C.quest_subtitle: "Crafting component."
+	quest.55F4BB16DB93C01E.quest_desc: ["Create Deco is the best mod around for taking your industrial, urban, or steampunk builds to the next level. With everything from catwalks to cage lamps and shipping containers to sheet metal, Create Deco integrates flawlessly with the existing selection of building blocks in Create."]
+	quest.566D6390193DD77D.quest_desc: [
+		"Brass Tunnels may be used on mechanical belts for four functions: 1) purely decorative, 2) splitting streams of items to multiple destinations, 3) sorting streams of items, and 4) combining multiple streams of items. Each tunnel can have an input or output portal. The status of being an input or output depends purely on the direction of the belt touching a given side."
+		""
+		"Tunnels which are placed immediately next to each other are automatically treated as a group, in most cases collecting from all inputs and distributing to all outputs. The way that items are distributed is controlled by the tunnels' value setting. Item stacks from different inputs will not be combined prior to distributing."
+	]
+	quest.566D6390193DD77D.quest_subtitle: "A Brass Tunnel is a machine that can only be placed on Mechanical Belts."
+	quest.56C8010167A4B825.quest_subtitle: "Decoration Block"
+	quest.56E21CF6CEE76C4C.quest_subtitle: "Decoration Block"
+	quest.583AC516A10C9711.quest_subtitle: "Decoration Block"
+	quest.5856137738C5229F.quest_desc: ["The Trading Depot Block can be used to automatically trade with villagers over the day."]
+	quest.588415583F6D634E.quest_subtitle: "Decoration Block"
+	quest.58B8821DCF4DDC81.quest_desc: [
+		""
+		"{ \"text\": \"Create Copycats+\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7C5E7060FAB3A110\" } }"
+	]
+	quest.597648AEE8268953.quest_subtitle: "Decoration Block"
+	quest.5A2450162FD24F7E.quest_desc: [
+		"Two Crushing Wheels must be placed next to each other horizontally or vertically one block apart. Both wheels must be given opposite rotational force. Any items to be crushed must be inserted where the wheels rotate inwards."
+		""
+		"Crushing wheels can be automated by placing a hopper at the top directly between the wheels and either a depot or conveyor belt below."
+	]
+	quest.5A2450162FD24F7E.quest_subtitle: "Crushing Wheels applie Crushing recipes to any items inserted from the direction they are spinning away from."
+	quest.5A2450162FD24F7E.title: "Crushing Wheels"
+	quest.5AF1979C8EE3249D.quest_subtitle: "Decoration Block"
+	quest.5B42670C93888FC4.quest_subtitle: "Decoration Block"
+	quest.5BE34A7DF70B1E7F.quest_subtitle: "Decoration Block"
+	quest.5C2108BD3DEEB0E6.quest_desc: [
+		"The Spout is a block used for filling liquid containers such as bottles or buckets, or crafting with liquids."
+		""
+		"The Spout can be filled with up to 1 bucket of any one liquid via Fluid Pipes, and it will empty some of its fluid onto compatible items that pass under it via a Conveyor Belt or Depot. "
+		""
+		"The spout takes 1 second to process an item regardless of the amount of fluid used, though delay between fills may be caused by the time it takes the spout to fill back up."
+	]
+	quest.5E0465DA39B3354D.quest_subtitle: "Decoration Block"
+	quest.5E0D162FB2932A41.quest_subtitle: "Decoration Block"
+	quest.5E56F602B8815496.quest_desc: [
+		"Right-click a Stock Link or a Stock Ticker with the Redstone Requester to connect it to the Logistics Network, then place it."
+		""
+		"The Redstone Requester’s request can be configured in its menu. It can request up to 256 of 9 different item types to be delivered to a specified Address."
+		""
+		"When powered with a redstone signal, the requester makes the request set in its UI. If the desired items are not found on the network, the request is not made."
+	]
+	quest.5E56F602B8815496.quest_subtitle: "The Redstone Requester is used to request Cardboard Packages from linked Packagers."
+	quest.5E6F48677A198FEE.quest_subtitle: "Decoration Block"
+	quest.5F5ACAA9FF2DF350.quest_subtitle: "Decoration Block"
+	quest.5FA0FD61BDF44067.quest_desc: ["Enables advanced mobility: Booster Rocket provides a speed burst."]
+	quest.6083C27BDAD82105.quest_subtitle: "Decoration Block"
+	quest.6098C7276359A9C5.quest_subtitle: "Decoration Block"
+	quest.60DBF181ED929607.quest_desc: ["Charges electric gear and also can emit damaging electric arcs towards players and mobs—a functional offensive and utility block."]
+	quest.61348E2551E8AD6C.quest_desc: [
+		"For the Rotation Speed Controller to work, it must be paired with a Large Cogwheel. The Rotation Speed Controller, when powered by the Large Cogwheel, outputs any desired speed of rotational force from its sides. It also does the opposite; when powered from its sides, it controls the speed of the Large Cogwheel."
+		""
+		"The rotation speed and direction can be changed in the Value Settings Screen at the front or the back of the machine. The speed can be set to a maximum of 256rpms clockwise or counter-clockwise."
+	]
+	quest.61348E2551E8AD6C.quest_subtitle: "The Rotation Speed Controller is a mechanical component that allows the player to precisely control rotational speed."
+	quest.614345CE5AB038B6.quest_subtitle: "Crafting component."
+	quest.617EBC25B0F97965.quest_desc: [
+		""
+		"{ \"text\": \"Create Slice and Dice\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6C049540C64342A8\" } }"
+	]
+	quest.61A9F8B30C379EEB.quest_subtitle: "Decoration Block"
+	quest.61F76D3FF8262A54.quest_desc: ["Create Bells \\& Whistles is an addon for the Create mod that focuses on the player experience, adding new decorative and utility blocks specifically suited for Create builds \\& contraptions."]
+	quest.61F76D3FF8262A54.title: "Create: Bells \\& Whistles"
+	quest.626580DB654F128D.quest_subtitle: "The Millstone is capable of applying milling recipes to any valid items inserted from above."
+	quest.62DB74C03D100293.quest_subtitle: "Decoration Block"
+	quest.62F1177325B16068.quest_desc: ["High current"]
+	quest.62FA8647798A15EE.quest_subtitle: "Decoration Block"
+	quest.632D1A4B5C9F4222.title: "&l&4Redstone"
+	quest.6350ADB7540C368D.quest_desc: [
+		"If the Smart Observer is placed with the front facing a container such as a Mechanical Belt, Funnel or Fluid Pipe, it will emit a Redstone signal when an item is detected inside. A Smart Observer will also emit a signal if the block placed in front of it matches the filter."
+		""
+		"If a Filter is applied to the Smart Observer, it will only emit a redstone signal when the item in the filter is detected."
+	]
+	quest.6350ADB7540C368D.quest_subtitle: "The Smart Observer is a machine that emits a redstone signal dependent on the block or items inside a container in front of it."
+	quest.63E5A6F388AA25D9.quest_subtitle: "Decoration Block"
+	quest.63E8F78EEA3063F7.quest_desc: [
+		""
+		"{ \"text\": \"Gearshift\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"24DDED464AE48E05\" } }"
+	]
+	quest.6444F64F434D7D25.quest_subtitle: "Decoration Block"
+	quest.64AB5CCDD9860DD8.quest_desc: ["Obtained by putting an Iron Sheet in a Rolling Mill."]
+	quest.64AB5CCDD9860DD8.quest_subtitle: "Crafting component."
+	quest.64E075328853897B.quest_subtitle: "Decoration Block"
+	quest.64F3F33955B72D60.quest_subtitle: "Decoration Block"
+	quest.66103C97558260D3.quest_subtitle: "Decoration Block"
+	quest.66108B4F2DBF2E3F.quest_desc: ["Obtained by putting a Copper Ingot in a Rolling Mill."]
+	quest.66108B4F2DBF2E3F.quest_subtitle: "Crafting component."
+	quest.66934314E00ED53C.quest_subtitle: "Decoration Block"
+	quest.66AA867F65118548.quest_subtitle: "Decoration Block"
+	quest.66C3C169307A8025.quest_desc: ["Allows the player to fly, move and swim faster. Works with water"]
+	quest.66D9F91519D52482.quest_desc: ["Blaze Cake is an item that can be fed to a Blaze Burner in order to make it Super-Heated."]
+	quest.67671FD1B34E7314.quest_subtitle: "Decoration Block"
+	quest.67C7CBC848DBCC0C.quest_subtitle: "Decoration Block"
+	quest.67DCAD0D8E27D742.quest_subtitle: "Decoration Block"
+	quest.6832CFEAFA7922E8.quest_desc: ["A device that produces immense stress when powered, halting the network by overstressing it"]
+	quest.68331DDD9F01BDC5.quest_desc: ["Works with fuel."]
+	quest.683F038B42039EB4.quest_subtitle: "Decoration Block"
+	quest.69189C6AF7556602.quest_subtitle: "Decoration Block"
+	quest.695CC32ED98F11B3.quest_desc: [
+		""
+		"{ \"text\": \"Create Central Kitchen\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"42195C45933ACA1E\" } }"
+	]
+	quest.69639FE3F7621EB8.quest_subtitle: "Decoration Block"
+	quest.69816C16E81355E8.quest_desc: ["A clutch that uncouples after a set delay when the network is overstressed. Can be reset with a wrench"]
+	quest.6986767827914A8E.quest_subtitle: "Decoration Block"
+	quest.698D5738EA593FFC.quest_subtitle: "Decoration Block"
+	quest.6A2D63867E5FDE2A.quest_subtitle: "Decoration Block"
+	quest.6A6CEE66F2315D7B.quest_subtitle: "Decoration Block"
+	quest.6B4961271FD5583C.quest_subtitle: "Decoration Block"
+	quest.6B7188472F6ED6AF.quest_desc: ["Assign this item to a redstone link frequency slot to match any item in that slot, including air."]
+	quest.6B8966D7EA9BB5FB.quest_desc: ["Hand cranks with a cogwheel installed. Handy for gear ratios and tight spaces"]
+	quest.6C049540C64342A8.quest_desc: ["Create Slice \\& Dice enables a variety of features to create better compatibility between mostly &aFarmer's Delight&r and &6Create&r. While it is designed to work with &aFarmer's Delight&r, it does work without it and also adds some compatibility features for other mods."]
+	quest.6C272AC9F9959704.quest_desc: [
+		"To create a Blaze Stove, Right-Click the Blaze Burner with a Cooking Guide in hand when sneaking."
+		""
+		"Cooking Guides are for Cooking Pots, other guides for different kitchenware are also applicable."
+	]
+	quest.6CD96328B7567F46.quest_desc: ["The Mechanical Harvester will harvest all mature crops it comes in contact with while moving forward."]
+	quest.6CD96328B7567F46.quest_subtitle: "The Mechanical Harvester is a component used on &3Contraptions&r to harvest crops."
+	quest.6D03D3B4D83C1840.quest_desc: [
+		"Right click the front of a Mechanical Crafter with a Wrench to change the direction it sends items during crafting. "
+		""
+		"Mechanical Crafters can be automatically filled by Funnels or Hoppers."
+		""
+		"On the back and sides of Mechanical Crafters, a Wrench can be used to connect or disconnect the inventory of two adjacent crafters. Crafters can share inventories while not participating in the same crafting recipe."
+		""
+		"Items can also be inserted or removed by hand."
+		""
+		"Each Mechanical Crafter has an internal gear that can only be powered by adjacent Mechanical Crafters or any size Cogwheel. This means only 1 Mechanical Crafter in a setup needs to be powered by a Cogwheel."
+		""
+		"When powered by rotational force and either powered with Redstone or all crafter slots are filled, Mechanical Crafters will send their items to adjacent crafters. For a successful recipe, the items must eventually meet in one crafter. Once all of the items reach the final Crafter, they will turn into the product."
+	]
+	quest.6D03D3B4D83C1840.quest_subtitle: "Mechanical Crafters are machines that can automatically craft items."
+	quest.6D3A3A4F218C6E3E.quest_subtitle: "Decoration Block"
+	quest.6D8218896BDC086E.quest_desc: [
+		""
+		"{ \"text\": \"Create Kart\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"60055D1DE16D8F03\" } }"
+	]
+	quest.6D8218896BDC086E.title: "Create Kart"
+	quest.6DE8ACA4F08C420E.quest_desc: ["Transfer stress capacity from one network to another while keeping the networks separate. Guarantees that the source network will not be affected when the destination network is overstressed."]
+	quest.6E0B19BE3664D674.quest_subtitle: "Decoration Block"
+	quest.6E8C6A4A07957E5A.quest_desc: [
+		"When Rotational Force is given to the Hose Pully, it can extend the hose infinitely. Reversing the Rotational Force will retract the hose back to the block. The hose of the Hose Pully must be extended by at least one block before it can function."
+		""
+		"A Fluid Pump is required for the hose to drain or flood liquids."
+		""
+		"-If a fluid is pumped out, it will drain a body of liquid down to the level of the hose. If multiple hose pulleys draw from the same source, it will effectively expedite the drainage process, provided that the pipe's capacity is maintained."
+		""
+		"-If a fluid is pumped in, it will flood a room of any size, with the hose marking the highest point of flooding."
+	]
+	quest.6E8C6A4A07957E5A.quest_subtitle: "The Hose Pulley lets down a hose that can drain bodies of liquids."
+	quest.6F6527213B0E0620.quest_subtitle: "Decoration Block"
+	quest.6F8DCE5AA76BBABA.quest_subtitle: "Crafting component."
+	quest.6FE2FE40C2F60183.quest_desc: ["Relays rotation in two directions independently."]
+	quest.6FFD93A35CC9EC5C.quest_subtitle: "Decoration Block"
+	quest.705E20D143863DAB.quest_subtitle: "Decoration Block"
+	quest.70B2D00A76DCDB5C.quest_desc: ["A flexible diode that can output precisely timed redstone pulses according to a configured sequence"]
+	quest.719218CEA358D540.quest_desc: ["Right-click the ground to place a Train Track facing away from you. Train tracks can be placed in eight different directions corresponding to the closest of the four cardinal direction and 45° increments in between. Tracks may also be placed on the side of blocks that have no blocks immediately above them. These tracks will have a 45° vertical incline. Break tracks using any pickaxe or by right clicking with a wrench while sneaking. Breaking with any other item will cause a track to disappear."]
+	quest.719218CEA358D540.quest_subtitle: "Train Tracks are special blocks used to support Trains."
+	quest.71FB3EA8CB37A038.quest_desc: ["A consumable item applied to Blaze Burners to enable them to burn liquid fuels, e.g. bioethanol or seed oil."]
+	quest.720FCE76832BE25A.quest_subtitle: "Decoration Block"
+	quest.727968EAA2864242.quest_desc: ["Right click a Ghast with an empty Chunk Loader to capture it."]
+	quest.7322A19FDA5B78E1.quest_desc: ["The Valve Handle functions much like the Hand Crank, though the amount and direction it rotates with one use can be adjusted in its Value Settings Screen."]
+	quest.732D1A96512F2BFD.quest_desc: [
+		"The Steam Engine is a block that provides Rotational Force. It outputs the highest Stress Unit (SU) capacity of all the survival-mode power-generating blocks. It converts the pressure caused by heating Water in a Fluid Tank into Rotational Force, allowing for large scale item production and multiple &3Contraptions&r to be powered."
+		""
+		"Steam Engines use heated Water for power and are placed on Fluid Tanks, which are then used as a boiler. A Shaft can be used on the engine to create a kinetic output. The direction of said output can be adjusted through the Value Settings on the side of the engine."
+		""
+		"Increasing the total power generated requires that one or more of the three characteristics (heat, size, water) of the Fluid Tank boiler be increased. This will increase the boiler's level to the lowest level reached by any of the three characteristics, increasing the maximum amount of SU Steam Engines are capable of generating from the boiler. A single Steam Engine can only extract up to 16,384 SU (The equivalent of 1 boiler level). To combat this, multiple Steam Engines can be attached to a single boiler to extract more power; however, this will not increase the total power generated by the boiler."
+		""
+		""
+		"The tank size is the basic characteristic of a steam boiler. The required dimensions are affected by the heat supplied. For a passive steam engine (level 0) the boiler must be a 2x2 fluid tank of preferably one block height (making it any higher will be a waste of resources). For an active steam engine (level 1 or higher) the boiler must have 4 blocks per heat level. For example, a level 1 boiler must have a tank made of at least 4 fluid tank blocks, a level 9 boiler must be made of at least 36 blocks and a level 18 boiler (maximum achievable) must be at least made of 72 blocks."
+		""
+		""
+		"A steam boiler requires heat to function. Heat sources must be placed underneath the boiler tank in order to affect it. All passive heat sources generate the same amount of heat. More heat can be generated with the help of Blaze Burners, which produce varying amounts of heat depending on their state."
+	]
+	quest.732D1A96512F2BFD.quest_subtitle: "The Steam Engine is a block that provides Rotational Force."
+	quest.73D645ADC3165165.quest_desc: [
+		""
+		"{ \"text\": \"Create Power Loader\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"727968EAA2864242\" } }"
+	]
+	quest.73F308184A32F95D.quest_desc: [
+		""
+		"{ \"text\": \"Create Crafts and Additions\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"43E4EE94BB396A7C\" } }"
+	]
+	quest.7417FEE6B105B0E2.quest_subtitle: "Decoration Block"
+	quest.743C84D1D94C5670.quest_subtitle: "The Brass Funnel is a block that can extract or insert items into inventories"
+	quest.74A7B0B9D9EB1B23.quest_desc: [
+		"The lamp can be activated with a redstone pulse. They will continue to emit a redstone signal afterwards. If multiple Rose Quartz Lamps are adjacent, activating one lamp will turn off other lamps up to 16 blocks away. They will emit a Redstone Comparator signal depending on how far away the comparator is to the active lamp."
+		""
+		"Lamps can also be toggled manually with a Wrench. Using this, multiple adjacent lamps can be on at once."
+	]
+	quest.74C5CD7971637A60.quest_subtitle: "Decoration Block"
+	quest.74C6ABAB8291BC3B.quest_desc: ["When powered, extends a redstone pulse for a specified time, much like a Redstone Repeater. The time can be set in its Value Settings Screen accessed by holding right-click. It can be set to extend a signal for 2 ticks up to 60 minutes. The settings can also be copied and pasted onto other extenders or Pulse Repeaters by using a Clipboard."]
+	quest.7524EFB1D33B92E0.quest_subtitle: "Decoration Block"
+	quest.752D65C71706BDE7.quest_subtitle: "Decoration Block"
+	quest.7540DDBD4DB959BD.quest_subtitle: "Decoration Block"
+	quest.763A7822DE6E05FA.quest_desc: [
+		""
+		"{ \"text\": \"Create Big Cannons\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C33870BEE8D21BA\" } }"
+	]
+	quest.7655E21D5CFB174C.quest_desc: ["The wolf is summoned by equipping the Mechanical Wolf Link in the Curios Head Slot."]
+	quest.768789FEB6EBB8F8.quest_desc: [
+		"A Blaze Burner is a heating component that is required for certain Mixing recipes. It can be used for heating Steam Engines, Bulk Smoking, Bulk Smelting, and as a decorative light source."
+		""
+		"Blaze Burners must have Blazes in them to function. To put a Blaze in an Empty Blaze Burner, right-click on a Blaze while holding an Empty Blaze Burner. Alternatively, an Empty Blaze Burner can be filled by right-clicking on a Blaze Spawner. This method can be repeated without risk of destroying the Blaze Spawner."
+		""
+		"Right-clicking a Blaze Burner with any item that can be used as Furnace fuel will temporarily put it in a Heated state. Right-clicking a Blaze Burner with a Blaze Cake will temporarily put it in a Super-Heated state."
+		""
+		"The Blaze inside changes its size and texture depending on the amount of fuel provided, following the phases:"
+		""
+		"Phase 1 — Smouldering — Does not provide any heat for mixing. This is the default state when placing the Burner or when the fuel runs out."
+		"Phase 2 — Heated/Kindled — Enables recipes that require heating. Lasts for the fuel's burn time and provides 1 heating level to Steam Engines per Blaze Burner"
+		"Phase 3 — Super-Heated/Seething — Enables every Mixing recipe and provides 2 heating levels to Steam Engines per Blaze Burner. Only achievable using the Blaze Cake. Always lasts for 160 seconds. The Blaze Burner cannot be re-fed during this phase."
+	]
+	quest.76919513DA354DBC.quest_desc: [
+		"The Gearbox can relay rotational power in four horizontal directions. The vertical counterpart, like the normal version, can relay power in four vertical directions. "
+		""
+		"When receiving input from any input side (sides with a shaft shape), the Gearbox will output/relay &arotational power&r in opposite spin for all of the remaining sides. In another word, when the input is clockwise, the output on the other 3 sides will be anti-clockwise, and vice-versa."
+	]
+	quest.76919513DA354DBC.quest_subtitle: "The Gearbox is a block used to transfer Rotational power in 4 directions, either horizontally or vertically."
+	quest.769EFC34C1F05AFC.quest_subtitle: "Decoration Block"
+	quest.7703F0CA1A8AB6F9.quest_desc: ["Andesite Alloy is a material used in Andesite Casing and simple kinetic blocks of Create. Among its many functions, it is an essential ingredient for crafting Shafts and both regular and large Cogwheels. Andesite Alloy is the most basic component construction material in Create."]
+	quest.77538A08DA40D357.quest_desc: ["Connect a Large Cogwheel to a Small Cogwheel, allowing you to change the speed of your Contraption "]
+	quest.77C016A83AD73399.quest_desc: ["Allows the player to controll a Brass Drone"]
+	quest.77C3D285E52CCA0E.quest_desc: [""]
+	quest.77C3D285E52CCA0E.quest_subtitle: "Table Cloths can be used to sell items to other players."
+	quest.77DB80B70AA648B9.quest_subtitle: "Decoration Block"
+	quest.783A9F94A33BDA01.quest_desc: ["Mounted Crossbow gives ranged support"]
+	quest.7917E75BBA3F0614.quest_desc: [
+		"First, use the display link on a Display Block to link it. Then place it on the Source Block that will be read from. Though it will link to any block, not every block can act as a display or source. "
+		""
+		"Right click the link to access its interface. Additional labels can be added to the output text through this interface. Some sources provide multiple options for formatting the text. Once the interface settings are accepted, the green light on the display link will start blinking, indicating transmission of information to the display blocks."
+	]
+	quest.7917E75BBA3F0614.quest_subtitle: "A Display Link is used to get information from a block and send it to blocks that can display it."
+	quest.791D998A97FB6138.quest_desc: [""]
+	quest.791D998A97FB6138.quest_subtitle: "Crafting component."
+	quest.794ED2661B8E4621.quest_desc: ["Allows the player to fly, move and swim faster. Works with water and fuel."]
+	quest.79820F087CB4B43D.quest_subtitle: "Decoration Block"
+	quest.79E01F6906DA951A.quest_desc: ["Automatically refills gadgets and armor that use water."]
+	quest.79ECE3A166EC3503.quest_desc: [
+		""
+		"{ \"text\": \"Create New Age\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"4FDF302D1E8EFA59\" } }"
+	]
+	quest.7AA7094E591A373B.quest_desc: ["A gearbox with all 4 sides spinning in the same direction"]
+	quest.7AAB0FDFAB0979F3.quest_desc: ["The Steam Whistle can be placed on Fluid Tanks. The Tank must have a heat source beneath it for the Whistle to function. It can be activated by Redstone. Right click with a Whistle in hand to extend it. The Whistle can be extended up to 12 times, playing up to 13 notes per octave. Use a Wrench to change the octave; 3 octaves are available. Engineer's Goggles can be used to view the current note."]
+	quest.7AAB0FDFAB0979F3.quest_subtitle: "The Steam Whistle is a musical block activated by redstone."
+	quest.7B1ED64FF75CBD29.quest_subtitle: "Decoration Block"
+	quest.7B58F7BBFA93F655.quest_subtitle: "Decoration Block"
+	quest.7BF2DDD8FDAFECE4.quest_subtitle: "Decoration Block"
+	quest.7C074B5E2A0EAA63.quest_desc: [
+		"To assemble a Train, the train must have at least one set of controls that face forward relative to the Train Station the train is created at. If a non-player conductor is desired, a Blaze Burner or Seat must be placed directly behind the controls."
+		""
+		"On a Train, Train Controls can be right clicked to take control of the Train. The player's ordinary movement options will affect the Train instead. Use the controls again or sneak to stop. Hold left or right at a fork to choose a path. Use the scroll wheel to adjust maximum speed. Hold jump to approach and align at a Station. If a Steam Whistle is attached, press the sprint key to blow it."
+	]
+	quest.7C074B5E2A0EAA63.quest_subtitle: "Train Controls are required in the creation of Trains."
+	quest.7C0D7726F7350FCB.quest_subtitle: "Decoration Block"
+	quest.7C4AC46B25F36F42.quest_desc: ["Most of the descriptions on this quest page are taken from create.fandom.com under the CC BY-SA license"]
+	quest.7C5E7060FAB3A110.quest_desc: [
+		"Create: Copycats+ is a Minecraft addon for the Create that brings together the features of several preceding “copycat” mods into a single, unified package. "
+		""
+		"It adds a wide range of customizable decorative blocks and items—known as \"copycats\"—that take on the textures and properties of other blocks while providing new shapes and functionalities."
+	]
+	quest.7C95B87737AE885F.quest_subtitle: "Decoration Block"
+	quest.7E1BCD3A6AE20348.quest_subtitle: "Decoration Block"
+	quest.7E2188DA059C8005.quest_desc: [
+		"Redstone links transfer redstone signals across long distances, keeping their redstone signal strength. When powered, a sending link causes receiving Redstone Links with matching frequency to emit redstone. The signal strength is kept. Receivers will output the strongest redstone strength received from sending links."
+		""
+		"The frequency can be changed by right clicking the link's slots with an item or block. Assign an item or block to at least one of the two frequency slots, and the redstone link will only send or receive signals to or from links with matching frequency slots."
+	]
+	quest.7E2188DA059C8005.quest_subtitle: "The Redstone Link is used to send and receive redstone signals to other links."
+	quest.7E9F178C0647E20C.quest_desc: [
+		"Create Dynamic Village is an addon for Create that adds four new professions for villagers:"
+		""
+		"- &6&nMechanical Engineer&r&r -- Buys \\& sells Create contraption parts"
+		""
+		"- &6&nHydraulic Engineer&r&r -- Buys \\& sells Create fluid management parts; pipes, pumps, diving gear etc."
+		""
+		"- &n&6Train Mechanic&r&r -- Buys \\& sells Create train system parts"
+		""
+		"- &n&6Miner&r&r -- Buys \\& sells Create mining equipment, as well as minerals/metals"
+	]
+	quest.7EB37F2B215C10DC.quest_subtitle: "Decoration Block"
+	quest.7EBF1BA8E3CD24D5.quest_subtitle: "Decoration Block"
+	quest.7EC1397C6E9D7E2A.quest_desc: ["A machine used to tap infinite fluid reservoirs (instead of ore veins). When placed in a chunk containing an infinite fluid vein, and connected to rotational power and piping, it continuously generates fluid. "]
+	quest.7EEA09630CE62CE6.quest_desc: ["Right‑click while holding it to scan chunks, revealing where you can place extraction machinery"]
+	quest.7EEA09630CE62CE6.quest_subtitle: "Ore Vein Finder is a tool used for finding infinite fluid and ore veins in Create Ore Excavation add-on."
+	quest.7F121F8D77B8FBA0.quest_subtitle: "Decoration Block"
+	quest.7F5D32DA7E8D094F.quest_desc: [
+		""
+		"{ \"text\": \"Clutch\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"35639D4A6DDF6FF9\" } }"
+	]
+	task.00B5E7E814AA1B4F.title: "Copper Paradise"
+	task.0A47BF4E705E027B.title: "Create Dynamic Village"
+	task.0AF1624A9681018C.title: "Create Teleporters"
+	task.10AAAFD96BEA4BA9.title: "Create Jetpacks"
+	task.1322FA8232B0BD4E.title: "Create Karts"
+	task.1AA82918C01E26AB.title: "Create New Age"
+	task.1F6F8FC66C9BD8E9.title: "Create"
+	task.250D1C121FA71FA4.title: "Create Mechanical Companion"
+	task.26F71D161367AA25.title: "Create Slice \\& Dice"
+	task.2A5B3F4C3443DFCE.title: "Create Evolution"
+	task.2B21BF2B88BC0935.title: "Create Deco"
+	task.315C13BCC0F5F359.title: "Create Connected"
+	task.331F32EE49605A36.title: "Create Slice \\& Dice"
+	task.35F27F49E7C6A1F6.title: "Logistic"
+	task.480EA6A8031EBB50.title: "Create New Furnitures"
+	task.4B96281C8CAD2881.title: "Create Stuff 'N Additions"
+	task.4C756260CD7BCCAE.title: "Create Deco"
+	task.50D342009E8600F6.title: "Create Central Kitchen"
+	task.562DA0531BAD8C98.title: "Info"
+	task.5A79E86125FC41B8.title: "Create Big Cannons"
+	task.5DD2ED5067A4479A.title: "Create Love \\& War"
+	task.607344A46E17BB48.title: "Create Goggles"
+	task.608C2A0762741C1A.title: "Create Ore Excavation"
+	task.60DA94B5D3E9F2F6.title: "Copycats+"
+	task.613A732D209CBFA5.title: "Create Bells \\& Whistles"
+	task.617AEA58832DE5E3.title: "Create Recycle Everything"
+	task.62024646E01745D2.title: "Create Bells & Whistles"
+	task.67746FE8627D8246.title: "Redstone"
+	task.6B8079DF70475D37.title: "Create Evolution"
+	task.708C1FEDF64B2466.title: "Create Connected"
+	task.72822E9A4BFB3E69.title: "Create Crafts \\& Additions"
+	task.7801ADA863C2CC13.title: "Create Stuff 'N Additions"
+	task.7852E5F7DF12F47C.title: "Create Copycats+"
+	task.7A2FA407A74EE61B.title: "Create Power Loader"
+	task.7AE305BA1D140E13.title: "Create Central Kitchen"
+	task.7C77FE62F1DA675D.title: "Format"
+	task.7D878EBBF469DCB7.title: "Create Trading Floor"
+}

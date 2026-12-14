@@ -1,0 +1,6 @@
+#Sun Nov 15 14:27:16 ART 2026
+RFOG_SB_FogWeather=false
+fogMistAdvanced=true
+fogSmoothingEnabled=false
+fogSmoothingPassEnabled=true
+fogVolumeEnabled=false

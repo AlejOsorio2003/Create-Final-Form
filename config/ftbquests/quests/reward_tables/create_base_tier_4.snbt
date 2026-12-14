@@ -1,0 +1,148 @@
+{
+	id: "473DEB430BCAA05F"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			count: 4
+			id: "69B836D3D02040AF"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+		}
+		{
+			count: 8
+			id: "1C4E3B81F6FCBE42"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			weight: 0.825f
+		}
+		{
+			count: 64
+			id: "03DB6AAC416343DE"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			weight: 0.125f
+		}
+		{
+			count: 4
+			id: "45D9D480C171F0C1"
+			item: {
+				count: 1
+				id: "create:brass_casing"
+			}
+		}
+		{
+			count: 8
+			id: "6E313251A64E23F2"
+			item: {
+				count: 1
+				id: "create:brass_casing"
+			}
+			weight: 0.825f
+		}
+		{
+			count: 16
+			id: "7FCE448193D4CC33"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+		}
+		{
+			count: 4
+			id: "06B0A68109C49BBF"
+			item: {
+				count: 1
+				id: "create:super_glue"
+			}
+		}
+		{
+			count: 4
+			id: "78A9B3DCD668BF25"
+			item: {
+				count: 1
+				id: "create:andesite_funnel"
+			}
+		}
+		{
+			count: 4
+			id: "26D45A46A0CD008A"
+			item: {
+				count: 1
+				id: "create:andesite_tunnel"
+			}
+		}
+		{
+			count: 2
+			id: "2946DA07DB8F29AF"
+			item: {
+				count: 1
+				id: "create:brass_funnel"
+			}
+		}
+		{
+			count: 2
+			id: "40FBF2C6D6536F1B"
+			item: {
+				count: 1
+				id: "create:brass_tunnel"
+			}
+		}
+		{
+			count: 2
+			id: "45FC046662B3C00F"
+			item: {
+				count: 1
+				id: "create:pulse_repeater"
+			}
+		}
+		{
+			count: 2
+			id: "51A640C651CDBF95"
+			item: {
+				count: 1
+				id: "create:pulse_extender"
+			}
+		}
+		{
+			count: 2
+			id: "32A02F3972642A44"
+			item: {
+				count: 1
+				id: "create:pulse_timer"
+			}
+		}
+		{
+			count: 2
+			id: "07D7B6DDEB6AFD5B"
+			item: {
+				count: 1
+				id: "create_connected:sequenced_pulse_generator"
+			}
+		}
+		{
+			count: 8
+			id: "6FD46D0D0B21B389"
+			item: {
+				count: 1
+				id: "create:item_vault"
+			}
+		}
+		{ id: "31317AEC8B7ECC4B", item: { count: 1, id: "create:stock_link" } }
+		{ id: "0E658B4A5E2650AF", item: { count: 1, id: "create:packager" } }
+		{
+			count: 2
+			id: "696FC26315E670BA"
+			item: {
+				count: 1
+				id: "create:blaze_cake"
+			}
+		}
+	]
+}

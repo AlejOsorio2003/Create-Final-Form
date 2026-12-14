@@ -1,0 +1,6 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"chromeware:cyber_arm"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:cyber_leg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:cyber_torso"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

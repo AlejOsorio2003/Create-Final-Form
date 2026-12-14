@@ -1,0 +1,91 @@
+{
+	id: "58397641B7B0F71C"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{
+			count: 4
+			id: "16186F73F5C04AC5"
+			item: {
+				count: 1
+				id: "create:andesite_casing"
+			}
+		}
+		{
+			count: 8
+			id: "20AAE9089DEDF31E"
+			item: {
+				count: 1
+				id: "create:andesite_casing"
+			}
+		}
+		{
+			count: 4
+			id: "5FACBE9D9C44033B"
+			item: {
+				count: 1
+				id: "create:belt_connector"
+			}
+		}
+		{
+			count: 8
+			id: "567B55421D1D93DC"
+			item: {
+				count: 1
+				id: "create:belt_connector"
+			}
+		}
+		{
+			count: 32
+			id: "4F4DB2BAA6923548"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			weight: 0.825f
+		}
+		{ id: "58870E7C6E0DC59B", item: { count: 1, id: "create:vertical_gearbox" } }
+		{ id: "37022F8B2E3EB2F0", item: { count: 1, id: "create:gearbox" } }
+		{
+			count: 2
+			id: "534A049264390A2F"
+			item: {
+				count: 1
+				id: "create:gearbox"
+			}
+		}
+		{
+			count: 2
+			id: "11049BE9A75F7F6E"
+			item: {
+				count: 1
+				id: "create:vertical_gearbox"
+			}
+		}
+		{
+			count: 16
+			id: "07988EBB54A06E68"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+		}
+		{
+			count: 2
+			id: "588843C144CB3225"
+			item: {
+				count: 1
+				id: "create:andesite_funnel"
+			}
+		}
+		{ id: "13A076FB2475B80F", item: { count: 1, id: "create:chute" } }
+		{
+			id: "0641259C6B672C13"
+			item: {
+				count: 1
+				id: "create:large_water_wheel"
+			}
+			weight: 0.75f
+		}
+	]
+}

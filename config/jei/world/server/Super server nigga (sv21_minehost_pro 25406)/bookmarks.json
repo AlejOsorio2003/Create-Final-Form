@@ -1,0 +1,10 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"create:gearshift"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"northstar:ice_box"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"northstar:mechanical_crafting/temperature_regulator","recipeType":"create:mechanical_crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"create:sequenced_gearshift"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"northstar:vanilla_ice_cream"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:pulp"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:item_hatch"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

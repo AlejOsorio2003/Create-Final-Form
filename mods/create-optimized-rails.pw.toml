@@ -1,0 +1,13 @@
+name = "Create: Optimized Rails"
+filename = "createoptimizedrails-neoforge-1.21.1-0.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9a1cb58e7b9d6e873e5d2d93795b65e46f69996e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9959243
+project-id = 1828442

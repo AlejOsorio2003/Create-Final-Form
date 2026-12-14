@@ -1,0 +1,67 @@
+#Chat message shown at countdown start (<player>, <seconds>)
+msgVotePrompt = "<player> wants to skip. Starts in <seconds>s"
+#0=one-sleep; otherwise % of online players
+requirePercentage = 0
+msgFinishTitleNight = "Good morning!"
+#Cinematic/Timelapse length in seconds
+durationSeconds = 12
+msgFinishSubtitleRain = ""
+msgFinishTitleRain = "Rain stopped!"
+#Earliest tick considered night (prevents too-early trigger)
+minNightTime = 12542
+msgVoteAutoCanceled = "Skip canceled (threshold lost)"
+msgStartSubtitleThunder = ""
+#Master switch
+enabled = true
+msgStartSubtitleRain = ""
+#Client-only sky shift ticks for cinematic during rain/thunder. 0..23999.
+cinematicSkyShiftTicks = 3000
+#cinematic | timelapse (cinematic = client-only animation; timelapse = server time warp)
+mode = "cinematic"
+#What % of online is needed to veto
+vetoPercentage = 50
+msgStartSubtitleNight = ""
+msgStartTitleRain = "Skipping rain…"
+#Allow skip during thunder
+allowThunderSkip = true
+msgStartSubtitle = ""
+#Actionbar text shown when player consents to night-skip.
+msgConsentNight = "Sleep-skip consent registered."
+#Enable pre-skip countdown vote
+voteEnabled = true
+#Actionbar text shown when player consents to rain-skip.
+msgConsentRain = "Rain-skip consent registered."
+msgFinishSubtitle = ""
+msgCancelTitle = "Skip canceled"
+msgFinishTitle = "Good morning!"
+#Show bossbar during skip
+uiBossbar = true
+#Show titles at start/finish
+uiTitles = true
+msgVoteCanceledBy = "Skip canceled by <player>"
+#Allow skipping rainy daytime via consent
+allowRainSkip = false
+#Show bossbar during countdown
+uiPendingBossbar = true
+#Enable veto votes during countdown
+vetoEnabled = true
+msgVetoCanceled = "Skip veto passed (<count>/<total> = <percent>%)"
+msgCancelSubtitle = ""
+msgStartTitleNight = "Skipping night…"
+#Countdown seconds
+voteCountdownSeconds = 10
+#Bossbar text for countdown (<seconds>)
+msgPendingBossbar = "Skip in <seconds>s"
+msgBossbar = "Skipping…"
+msgFinishSubtitleNight = ""
+msgFinishSubtitleThunder = ""
+#After skip, clear thunder/rain if thunder was present
+clearThunderAfter = false
+msgFinishTitleThunder = "Thunder passed!"
+msgVetoRegistered = "<player> voted to cancel (<count>/<total> = <percent>%)"
+#After skip, clear rain if rain was present
+clearRainAfter = false
+msgStartTitleThunder = "Skipping thunder…"
+#Daytime after skip (1000 = vanilla morning)
+targetTime = 1000
+msgStartTitle = "Skipping…"

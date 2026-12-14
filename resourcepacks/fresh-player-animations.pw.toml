@@ -1,0 +1,13 @@
+name = "Trailer Player Animations"
+filename = "TrailerPlayerAnimations_v0.6.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f940b2182320b7b5e88097def43b750edfa807d9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7042371
+project-id = 1014149

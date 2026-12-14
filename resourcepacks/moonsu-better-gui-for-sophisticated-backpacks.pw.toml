@@ -1,0 +1,13 @@
+name = "[Moonsu] Better GUI for Sophisticated Backpacks"
+filename = "[Moonsu] Better GUI for Sophisticated Backpacks 2.0 1.21.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2a8e54dea9346c49e3b21d76307da52f5a7051b9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6051033
+project-id = 994247

@@ -1,0 +1,13 @@
+name = "Fresh Animations: Spiders"
+filename = "FA-Spiders-v2.3.1.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "10d35fc5cc230c1496aff6e63d36994b97685cf3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9389428
+project-id = 1346116

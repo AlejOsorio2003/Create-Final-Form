@@ -1,0 +1,14 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"chromeware:sentry"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:dense_marrow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:rara_avis"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:chrome_compressor"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:microrotors"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:second_heart"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:lynx_paws"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:bionic_joints"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:cyber_arm"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:mantis_blades"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"creatorsword:flywheel_mace"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

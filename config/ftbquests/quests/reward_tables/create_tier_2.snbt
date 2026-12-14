@@ -1,0 +1,255 @@
+{
+	id: "6041ACBE4DEC8425"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{
+			count: 4
+			id: "111C6A61C7E2DF4F"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+		}
+		{
+			count: 8
+			id: "69E93BFD828C7CBD"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			weight: 0.825f
+		}
+		{
+			count: 64
+			id: "41FFC65073CE6639"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			weight: 0.125f
+		}
+		{
+			count: 4
+			id: "0761D08D92BF7FBC"
+			item: {
+				count: 1
+				id: "create:brass_casing"
+			}
+		}
+		{
+			count: 8
+			id: "4C6EA935976A33A8"
+			item: {
+				count: 1
+				id: "create:brass_casing"
+			}
+			weight: 0.825f
+		}
+		{
+			count: 16
+			id: "721E4EB0E195749F"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+		}
+		{
+			count: 4
+			id: "6E5F0FE474249AA0"
+			item: {
+				count: 1
+				id: "create:super_glue"
+			}
+		}
+		{
+			count: 4
+			id: "05C9727FFE27EC1E"
+			item: {
+				count: 1
+				id: "create:andesite_funnel"
+			}
+		}
+		{
+			count: 4
+			id: "56DEDE8D23796C78"
+			item: {
+				count: 1
+				id: "create:andesite_tunnel"
+			}
+		}
+		{
+			count: 2
+			id: "067303976C4EE3E6"
+			item: {
+				count: 1
+				id: "create:brass_funnel"
+			}
+		}
+		{
+			count: 2
+			id: "5015D234B81B8C5A"
+			item: {
+				count: 1
+				id: "create:brass_tunnel"
+			}
+		}
+		{
+			count: 2
+			id: "2E9863C85640FEC6"
+			item: {
+				count: 1
+				id: "create:pulse_repeater"
+			}
+		}
+		{
+			count: 2
+			id: "29E8F67B196D4FE3"
+			item: {
+				count: 1
+				id: "create:pulse_extender"
+			}
+		}
+		{
+			count: 2
+			id: "0D4BC29CC9EED52D"
+			item: {
+				count: 1
+				id: "create:pulse_timer"
+			}
+		}
+		{
+			count: 2
+			id: "6EEBCC7EA156D7AD"
+			item: {
+				count: 1
+				id: "create_connected:sequenced_pulse_generator"
+			}
+		}
+		{
+			count: 8
+			id: "046CE4DB97578C34"
+			item: {
+				count: 1
+				id: "create:item_vault"
+			}
+		}
+		{ id: "03B4492DF2F7BEE7", item: { count: 1, id: "create:stock_link" } }
+		{ id: "4314B0AA8AFDC139", item: { count: 1, id: "create:packager" } }
+		{
+			count: 2
+			id: "143D04F86C08F21E"
+			item: {
+				count: 1
+				id: "create:blaze_cake"
+			}
+		}
+		{ id: "6BFD6B732482D3B2", item: { count: 1, id: "create_connected:inverted_clutch" } }
+		{ id: "543445627793AA2B", item: { count: 1, id: "create_connected:inverted_gearshift" } }
+		{
+			count: 4
+			id: "218E4465887C6B7E"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createteleporters:redstone_pearl"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			count: 4
+			id: "31F80E9AE05A55C0"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createteleporters:quantum_fluid_bucket"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			count: 4
+			id: "551DE1E752601661"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createbigcannons:casting_sand"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{ id: "530A5DA80A329BDD", item: { components: { "ftbquests:missing_item": "createbigcannons:big_cartridge" }, count: 1, id: "ftbquests:missing_item" } }
+		{
+			count: 2
+			id: "54778590130746E5"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createbigcannons:solid_shot"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			count: 4
+			id: "348A0CDF5E76696F"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createbigcannons:powder_charge"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			count: 4
+			id: "219417B4C2997DB5"
+			item: {
+				components: {
+					"ftbquests:missing_item": "create_new_age:overcharged_gold"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			count: 4
+			id: "6001680A39EA7179"
+			item: {
+				components: {
+					"ftbquests:missing_item": "create_new_age:overcharged_iron"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			count: 4
+			id: "71B368095960D31D"
+			item: {
+				components: {
+					"ftbquests:missing_item": "create_new_age:overcharged_diamond"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{ id: "2BA638C8628831AC", item: { count: 1, id: "createaddition:alternator" } }
+		{ id: "65263DFF360CAE0B", item: { components: { "ftbquests:missing_item": "createloveandwar:forgotten_gunsmith_parts" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "435DC946D564BC30", item: { count: 1, id: "create_connected:brake" } }
+		{ id: "5E193E55DD3F9AA7", item: { components: { "ftbquests:missing_item": "createloveandwar:law_workbench" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "26BE536D407F229A", item: { count: 1, id: "create_jetpack:jetpack" } }
+		{
+			count: 8
+			id: "4F11F3F0D2A67F44"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createloveandwar:brass_cup"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+	]
+}

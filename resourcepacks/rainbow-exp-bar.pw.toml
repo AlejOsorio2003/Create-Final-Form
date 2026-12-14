@@ -1,0 +1,13 @@
+name = "Rainbow eXP-Bar"
+filename = "Rainbow eXP-Bar.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "53ca9ca7fb996ad6d14b865d7bc016670e164fca"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5432270
+project-id = 952504

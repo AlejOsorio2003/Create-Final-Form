@@ -1,0 +1,19 @@
+#Experience levels one uncraft costs, in every Uncrafter. 0 = free.
+# Default: 0
+# Range: 0 ~ 100
+uncrafterXpLevels = 0
+#Chance in percent that a taken ingredient is lost. 0 = never.
+# Default: 0
+# Range: 0 ~ 100
+ingredientLossPercent = 0
+#Allow uncrafting damaged tools and armor. The ingredient count shrinks with the remaining durability.
+allowDamagedItems = true
+#Item ids that can never be uncrafted, for example ["minecraft:tnt"].
+blacklist = []
+#Extra recipe type ids whose recipes can be uncrafted, for example ["somemod:assembling"].
+#Crafting-table recipes of every mod already work.
+extraRecipeTypes = []
+#Data component ids that do NOT stop an item from being uncrafted (they are simply lost).
+#Damage and repair cost are always allowed. Any other component blocks uncrafting by default,
+#because components can hold items or energy. Example: ["minecraft:custom_name"].
+allowedComponents = []

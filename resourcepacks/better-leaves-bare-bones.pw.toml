@@ -1,0 +1,13 @@
+name = "Better Leaves - Bare Bones"
+filename = "Bare Bones Better Leaves 1.4.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0e1b4de928caf6043f9022a0e27209f4b0a3c60f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8944441
+project-id = 1177303

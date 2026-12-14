@@ -1,0 +1,129 @@
+{
+	id: "70896BC3F4D8432E"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{
+			count: 2
+			id: "4D027497B5379BC5"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+		}
+		{
+			count: 4
+			id: "7AA862DF278C176E"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+		}
+		{
+			count: 8
+			id: "16F6C6DBC25654E6"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+		}
+		{ id: "6167483528588C85", item: { components: { "ftbquests:missing_item": "createloveandwar:forgotten_gunsmith_parts" }, count: 1, id: "ftbquests:missing_item" } }
+		{
+			id: "7D1EEBA47915923C"
+			type: "xp_levels"
+			xp_levels: 2
+		}
+		{
+			id: "58B8180F1F88363B"
+			type: "xp_levels"
+			xp_levels: 3
+		}
+		{
+			id: "66F56187576DCA20"
+			type: "xp_levels"
+			xp_levels: 5
+		}
+		{ id: "79C0CE41E72435F4", item: { components: { "ftbquests:missing_item": "createloveandwar:steel_ingot" }, count: 1, id: "ftbquests:missing_item" } }
+		{
+			count: 2
+			id: "7DC9EA5DF9892819"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createloveandwar:steel_ingot"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			count: 4
+			id: "57B64A4805B72893"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createloveandwar:steel_ingot"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{ id: "2309F2321BBB2E52", item: { components: { "ftbquests:missing_item": "createloveandwar:tungsten" }, count: 1, id: "ftbquests:missing_item" } }
+		{
+			count: 2
+			id: "57471FD969131340"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createloveandwar:tungsten"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			count: 4
+			id: "63CCDD88812B9114"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createloveandwar:tungsten"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			count: 2
+			id: "1BF78E73E53ED28C"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createloveandwar:redstone_circuit"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{ id: "185B04B8909A0776", item: { components: { "ftbquests:missing_item": "createloveandwar:sulphur_block" }, count: 1, id: "ftbquests:missing_item" } }
+		{
+			count: 4
+			id: "2FA2D64F15C79BCB"
+			item: {
+				count: 1
+				id: "minecraft:gunpowder"
+			}
+		}
+		{
+			count: 8
+			id: "0B72492307436930"
+			item: {
+				count: 1
+				id: "minecraft:gunpowder"
+			}
+		}
+		{
+			count: 16
+			id: "2AB6485AD49494A9"
+			item: {
+				count: 1
+				id: "minecraft:gunpowder"
+			}
+		}
+	]
+}

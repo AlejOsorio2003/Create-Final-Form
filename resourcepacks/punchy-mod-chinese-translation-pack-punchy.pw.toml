@@ -1,0 +1,13 @@
+name = "Punchy Mod Chinese Translation Pack（Punchy汉化包）"
+filename = "Punchy汉化包.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e697c91c75a1e09629d5a4c3b864021cc3485848"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7935497
+project-id = 1514981

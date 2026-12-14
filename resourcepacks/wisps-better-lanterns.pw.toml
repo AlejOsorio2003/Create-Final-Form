@@ -1,0 +1,13 @@
+name = "Wisp's Better Lanterns"
+filename = "Wisps Better Lanterns v3.1.0.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bc81a60f1241d081f289104c284b01ef59aad9c3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8690594
+project-id = 1229201

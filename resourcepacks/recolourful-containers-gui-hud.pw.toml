@@ -1,0 +1,13 @@
+name = "Recolourful Containers GUI + HUD"
+filename = "Recolourful Containers 3.1.4 (1.19.4+).zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "802ca58c93fedc5ecbf83ba93df2dc50b6e79c41"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9030933
+project-id = 1076084

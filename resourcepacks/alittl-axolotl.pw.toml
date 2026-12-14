@@ -1,0 +1,13 @@
+name = "Alittl Axolotl & Friends- Animated 3D bucket friends! [Java Version]"
+filename = "Alittle_Axolotl.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "91f6d4cfbf7e00460b91981e7494cb9a0da9fe21"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6153054
+project-id = 495032

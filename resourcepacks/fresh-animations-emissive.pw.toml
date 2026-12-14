@@ -1,0 +1,13 @@
+name = "Fresh Animations: Emissive"
+filename = "FA-Emissive-v1.7.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f7cf8c02f166611340d5f2a062a3ad2145365b21"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9381495
+project-id = 1346083

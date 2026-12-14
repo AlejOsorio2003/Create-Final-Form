@@ -1,0 +1,13 @@
+name = "Connected Glass Packs"
+filename = "Connected_Glass_1.21.1.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c0c78802b4a0313fce9eb721520d03724f9e6eb3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9167640
+project-id = 1743856

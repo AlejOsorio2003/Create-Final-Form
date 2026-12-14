@@ -1,0 +1,13 @@
+name = "Bare Bones PBR x128"
+filename = "Bare-Bones-PBR.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a4fc5b99af61c43fef9875d5681fce2c1d534b6e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9492800
+project-id = 1550467

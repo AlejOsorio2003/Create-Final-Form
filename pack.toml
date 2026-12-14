@@ -1,0 +1,13 @@
+name = "Create Final Form"
+author = "Amigos"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "412d50764209d9ccf8f6df82267d0c9de036d560135fd106b474c6f786dc988e"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.256"

@@ -1,0 +1,13 @@
+name = "Bare Bones x Fresh Buckets"
+filename = "Bare Bones x Fresh Buckets.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "56b93ff3747b7b0da1ec806c3ffb5ac36fa6ac4b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8998840
+project-id = 1553671

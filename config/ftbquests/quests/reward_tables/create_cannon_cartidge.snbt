@@ -1,0 +1,53 @@
+{
+	id: "753B52AA8DFEA73F"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{ id: "57B1CAA48D4104B2", item: { components: { "ftbquests:missing_item": "createbigcannons:filled_autocannon_cartridge" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "7A93609D648596DA", item: { components: { "ftbquests:missing_item": "createbigcannons:machine_gun_round" }, count: 1, id: "ftbquests:missing_item" } }
+		{
+			id: "37567F650B11B055"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createbigcannons:autocannon_ammo_container"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+			weight: 1.25f
+		}
+		{ id: "1484793CC2C1374F", item: { components: { "ftbquests:missing_item": "createbigcannons:solid_shot" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "15E98A8D22EE525C", item: { components: { "ftbquests:missing_item": "createbigcannons:ap_shot" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "21860CCD4ED74B66", item: { components: { "ftbquests:missing_item": "createbigcannons:bag_of_grapeshot" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "630244A545A5BD03", item: { components: { "ftbquests:missing_item": "createbigcannons:he_shell" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "5588A2CB0B4E6324", item: { components: { "ftbquests:missing_item": "createbigcannons:ap_shell" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "554B2FE153D47264", item: { components: { "ftbquests:missing_item": "createbigcannons:shrapnel_shell" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "63E0B5AD5805F18A", item: { components: { "ftbquests:missing_item": "createbigcannons:fluid_shell" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "238D9F6B6D2C4077", item: { components: { "ftbquests:missing_item": "createbigcannons:smoke_shell" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "34090F67606F179D", item: { components: { "ftbquests:missing_item": "createbigcannons:drop_mortar_shell" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "3C991342DFB4341D", item: { components: { "ftbquests:missing_item": "createbigcannons:mortar_stone" }, count: 1, id: "ftbquests:missing_item" } }
+		{
+			count: 2
+			id: "2EA4F2B13ECBE530"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createbigcannons:powder_charge"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+			weight: 1.75f
+		}
+		{
+			id: "6E181ED5433B6165"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createbigcannons:powder_charge"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+			weight: 2.5f
+		}
+	]
+}

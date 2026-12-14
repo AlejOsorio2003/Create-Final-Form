@@ -1,0 +1,46 @@
+{
+	id: "039DFB2B03325609"
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{
+			count: 2
+			id: "2BFFC6611287AD2B"
+			item: {
+				components: {
+					"ftbquests:missing_item": "createbigcannons:casting_sand"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+			weight: 2.0f
+		}
+		{ id: "4C768D6CE6C6D5CB", item: { components: { "ftbquests:missing_item": "createbigcannons:very_small_cast_mould" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "6E98526FE2310024", item: { components: { "ftbquests:missing_item": "createbigcannons:small_cast_mould" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "68CC7054C1F42504", item: { components: { "ftbquests:missing_item": "createbigcannons:medium_cast_mould" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "430564ADA91B5C8D", item: { components: { "ftbquests:missing_item": "createbigcannons:large_cast_mould" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "03AE0F280382C31E", item: { components: { "ftbquests:missing_item": "createbigcannons:very_large_cast_mould" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "12D1CCABCC872A43", item: { components: { "ftbquests:missing_item": "createbigcannons:cannon_end_cast_mould" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "2A94D068585539E5", item: { components: { "ftbquests:missing_item": "createbigcannons:sliding_breech_cast_mould" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "4E475338B403EE88", item: { components: { "ftbquests:missing_item": "createbigcannons:screw_breech_cast_mould" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "24688523D124389E", item: { components: { "ftbquests:missing_item": "createbigcannons:autocannon_breech_cast_mould" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "2B32D2C497BB2EC8", item: { components: { "ftbquests:missing_item": "createbigcannons:autocannon_recoil_spring_cast_mould" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "0D2F9B7490B3BE76", item: { components: { "ftbquests:missing_item": "createbigcannons:autocannon_barrel_cast_mould" }, count: 1, id: "ftbquests:missing_item" } }
+		{
+			id: "2FEEDF800F94F194"
+			item: {
+				count: 1
+				id: "minecraft:oak_log"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "07577CF493FB9185"
+			item: {
+				count: 1
+				id: "create:mechanical_saw"
+			}
+			weight: 1.25f
+		}
+	]
+}

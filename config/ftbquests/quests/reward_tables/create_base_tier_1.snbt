@@ -1,0 +1,105 @@
+{
+	id: "26420CEB0F9C9093"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			count: 8
+			id: "5F9390C72FAF272F"
+			item: {
+				count: 1
+				id: "minecraft:andesite"
+			}
+		}
+		{
+			count: 16
+			id: "17EDB966705A0F98"
+			item: {
+				count: 1
+				id: "minecraft:andesite"
+			}
+		}
+		{
+			count: 4
+			id: "2079DB1F6994FE52"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+		}
+		{
+			count: 8
+			id: "181BA1F1C56F5609"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+		}
+		{
+			count: 32
+			id: "1438F62C0792D350"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			weight: 0.75f
+		}
+		{
+			count: 4
+			id: "088396DAB5767430"
+			item: {
+				count: 1
+				id: "create:shaft"
+			}
+		}
+		{
+			count: 8
+			id: "4E9365988F1A65B4"
+			item: {
+				count: 1
+				id: "create:shaft"
+			}
+		}
+		{
+			count: 2
+			id: "1873D32775B1FC0E"
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
+		}
+		{
+			count: 4
+			id: "161E076DCFC66CEA"
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
+		}
+		{
+			count: 2
+			id: "26D9B4E3229E9688"
+			item: {
+				count: 1
+				id: "create:large_cogwheel"
+			}
+		}
+		{
+			count: 4
+			id: "03DFB2E7AC65D9B4"
+			item: {
+				count: 1
+				id: "create:large_cogwheel"
+			}
+		}
+		{ id: "518C53145805124E", item: { count: 1, id: "create:andesite_casing" } }
+		{
+			count: 4
+			id: "2FE32B470A9A72C0"
+			item: {
+				count: 1
+				id: "create:andesite_casing"
+			}
+		}
+	]
+}

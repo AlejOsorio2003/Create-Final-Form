@@ -1,0 +1,44 @@
+{
+  "ram": {
+    "x": 0.4890625,
+    "y": 0.80844796,
+    "scale": 1.0,
+    "visible": true
+  },
+  "quickhacks": {
+    "x": 0.018229166,
+    "y": 0.8104126,
+    "scale": 1.0,
+    "visible": true
+  },
+  "target": {
+    "x": 0.9765625,
+    "y": 0.39980355,
+    "scale": 1.0,
+    "visible": true
+  },
+  "scan": {
+    "x": 0.7994792,
+    "y": 0.6021611,
+    "scale": 1.0,
+    "visible": true
+  },
+  "immunosuppressant": {
+    "x": 0.5005208,
+    "y": 0.0913556,
+    "scale": 1.5,
+    "visible": true
+  },
+  "call_ringing": {
+    "x": 0.99635416,
+    "y": 0.14833006,
+    "scale": 1.0,
+    "visible": true
+  },
+  "call": {
+    "x": 0.9890625,
+    "y": 0.026522594,
+    "scale": 1.0,
+    "visible": true
+  }
+}

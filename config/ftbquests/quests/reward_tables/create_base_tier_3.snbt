@@ -1,0 +1,161 @@
+{
+	id: "546F3EC5C9E4DE4A"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 4
+			id: "416B3E160A440D39"
+			item: {
+				count: 1
+				id: "create:iron_sheet"
+			}
+		}
+		{
+			count: 4
+			id: "3AD0DBE7D99B0A63"
+			item: {
+				count: 1
+				id: "create:golden_sheet"
+			}
+		}
+		{
+			count: 4
+			id: "2EB884CD023454E5"
+			item: {
+				count: 1
+				id: "create:copper_sheet"
+			}
+		}
+		{
+			count: 8
+			id: "5A0FA4546734A8C7"
+			item: {
+				count: 1
+				id: "create:iron_sheet"
+			}
+		}
+		{
+			count: 8
+			id: "1CD0048F03B2BDF6"
+			item: {
+				count: 1
+				id: "create:golden_sheet"
+			}
+		}
+		{
+			count: 8
+			id: "4419471088E3DEAE"
+			item: {
+				count: 1
+				id: "create:copper_sheet"
+			}
+		}
+		{ id: "053621C3E66AB914", item: { count: 1, id: "create:clutch" } }
+		{
+			count: 2
+			id: "0EDA9E8831DAE9D0"
+			item: {
+				count: 1
+				id: "create:clutch"
+			}
+		}
+		{ id: "2677E0C304F77B85", item: { count: 1, id: "create:gearshift" } }
+		{
+			count: 2
+			id: "4F3E57D4292BD6DB"
+			item: {
+				count: 1
+				id: "create:gearshift"
+			}
+		}
+		{
+			count: 4
+			id: "4FD90D7D43A10B79"
+			item: {
+				count: 1
+				id: "create:andesite_funnel"
+			}
+		}
+		{
+			count: 4
+			id: "766AB704CA3FC60B"
+			item: {
+				count: 1
+				id: "create:andesite_tunnel"
+			}
+		}
+		{
+			count: 2
+			id: "33E49CA78BA62FE6"
+			item: {
+				count: 1
+				id: "minecraft:copper_block"
+			}
+		}
+		{
+			count: 4
+			id: "6976D8390111D3EA"
+			item: {
+				count: 1
+				id: "minecraft:copper_block"
+			}
+			weight: 0.75f
+		}
+		{
+			count: 16
+			id: "681F44249B8280EF"
+			item: {
+				count: 1
+				id: "minecraft:copper_block"
+			}
+			weight: 0.05f
+		}
+		{
+			count: 4
+			id: "6655AF8F26CB8F4A"
+			item: {
+				count: 1
+				id: "create:fluid_pipe"
+			}
+			weight: 0.825f
+		}
+		{
+			count: 8
+			id: "1B7A0B98D6F4ABB4"
+			item: {
+				count: 1
+				id: "create:fluid_pipe"
+			}
+		}
+		{
+			count: 16
+			id: "16929F0432609D4C"
+			item: {
+				count: 1
+				id: "create:fluid_pipe"
+			}
+			weight: 0.825f
+		}
+		{ id: "6A231841C54E18C9", item: { count: 1, id: "create:fluid_tank" } }
+		{
+			count: 2
+			id: "1BE2408DC488F140"
+			item: {
+				count: 1
+				id: "create:redstone_link"
+			}
+		}
+		{ id: "22320437785960D7", item: { count: 1, id: "create:speedometer" } }
+		{ id: "24F2E5C19EA10A5A", item: { count: 1, id: "create:stressometer" } }
+		{ id: "00A1B86B78E484E0", item: { count: 1, id: "create:chain_conveyor" } }
+		{
+			count: 16
+			id: "32A9FCB0E4220C15"
+			item: {
+				count: 1
+				id: "create:cardboard"
+			}
+		}
+	]
+}

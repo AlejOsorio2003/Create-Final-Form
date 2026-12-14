@@ -1,0 +1,13 @@
+name = "Bare Bones x Fresh Animations: Player Extension"
+filename = "Bare Bones x FA+Player.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "04165ffcf4e2c4ffa9725fb481aa99cee900c5bc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8363122
+project-id = 1550511

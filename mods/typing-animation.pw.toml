@@ -1,0 +1,13 @@
+name = "Typing Animation"
+filename = "typinganimation-1.3.0-1.21-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9b75f9ef27a6d0f8e0410df8cdc669c7fdebde73"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9516196
+project-id = 1741028

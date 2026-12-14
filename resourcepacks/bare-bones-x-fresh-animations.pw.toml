@@ -1,0 +1,13 @@
+name = "Bare Bones x Fresh Animations"
+filename = "Bare Bones x Fresh Animations 1.10.4.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ae9de15cdb4fadcce880661ed3850c0462aca05a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7674174
+project-id = 499464

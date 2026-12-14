@@ -1,0 +1,13 @@
+name = "Create: Seats Third Person"
+filename = "createseatsthirdperson-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b6c7bc8f093e3170a4a5230a7e2be04148956d8d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8357588
+project-id = 1581680

@@ -1,0 +1,13 @@
+name = "Unicorns & Legends: [1.20++,1.21++ Forge/neoforge] [deprecated]"
+filename = "unicorns__legends-6.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5e82dad6c6af643b94adcc418cf40daad876c89f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6233021
+project-id = 1163566

@@ -1,0 +1,27 @@
+{
+  "PROPULSION": {
+    "x": 330,
+    "y": 288,
+    "width": 132,
+    "height": 57,
+    "userPlaced": false,
+    "visible": true
+  },
+  "FORCE_GIZMO": {
+    "x": 418,
+    "y": 328,
+    "width": 124,
+    "height": 62,
+    "userPlaced": false,
+    "visible": true
+  },
+  "DIAGRAM": {
+    "x": 0,
+    "y": 0,
+    "width": 267,
+    "height": 185,
+    "userPlaced": true,
+    "visible": true
+  },
+  "CUSTOM_HUD": {}
+}

@@ -1,0 +1,23 @@
+{
+	id: "223FF7B9AAA92F24"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{ id: "355A9291E6DFCE54", item: { count: 1, id: "minecraft:white_wool" } }
+		{ id: "0AC6ADF80F479130", item: { count: 1, id: "minecraft:light_gray_wool" } }
+		{ id: "49F8845E4972A936", item: { count: 1, id: "minecraft:gray_wool" } }
+		{ id: "15E822FDA8685345", item: { count: 1, id: "minecraft:black_wool" } }
+		{ id: "01E3A88A94DB4F66", item: { count: 1, id: "minecraft:brown_wool" } }
+		{ id: "0E035A95B78CF82A", item: { count: 1, id: "minecraft:red_wool" } }
+		{ id: "780BC77766819A6B", item: { count: 1, id: "minecraft:orange_wool" } }
+		{ id: "5B13A2E4E7B83400", item: { count: 1, id: "minecraft:yellow_wool" } }
+		{ id: "36E0E0C2624CC4B9", item: { count: 1, id: "minecraft:lime_wool" } }
+		{ id: "701052173040ABAE", item: { count: 1, id: "minecraft:green_wool" } }
+		{ id: "5304CB4BC80DA4BC", item: { count: 1, id: "minecraft:cyan_wool" } }
+		{ id: "20AF332142159E50", item: { count: 1, id: "minecraft:light_blue_wool" } }
+		{ id: "6236959D0609C9CA", item: { count: 1, id: "minecraft:blue_wool" } }
+		{ id: "4187FDE43B7C467E", item: { count: 1, id: "minecraft:purple_wool" } }
+		{ id: "035FE979B38678F0", item: { count: 1, id: "minecraft:magenta_wool" } }
+		{ id: "463C50217869F0F7", item: { count: 1, id: "minecraft:pink_wool" } }
+	]
+}

@@ -1,0 +1,13 @@
+name = "RetroVision"
+filename = "§aretrovision_v1.80.1.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7820b2e88f2088698f89c2de7c5cb0158c27d17e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7378942
+project-id = 1058040

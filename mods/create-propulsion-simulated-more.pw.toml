@@ -1,0 +1,13 @@
+name = "Create Propulsion: Simulated more"
+filename = "createpropulsionsimulatedmore-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0a8a89be50d9c8cac64c0e17fd6b524ca5e9a3aa"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9376614
+project-id = 1757949
