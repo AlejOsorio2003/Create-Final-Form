@@ -15,8 +15,6 @@ Modpack para Minecraft 1.21.1 (NeoForge). Se actualiza solo cada vez que abrís 
 
 5. **Jugá**: doble clic en la instancia. La primera vez tarda unos minutos porque descarga todos los mods.
 
-Si aparece un aviso pidiendo descargar un mod a mano, abrí el link que muestra, descargalo y ponelo en la carpeta que indica. Es una sola vez.
-
 ## Cada vez que juegues
 
 Abrí Prism → doble clic en la instancia. Si hay mods nuevos, se descargan solos antes de abrir el juego.
@@ -32,3 +30,8 @@ La instancia viene con **6 GB**. Si tu PC tiene poca RAM, bajala: clic derecho e
 | 8 GB | 4096 – 5120 MB (mejor sin shaders) |
 
 Tus controles y opciones de video no se pisan con las actualizaciones.
+
+## Si algo falla
+
+- **El juego se cierra al abrir (crash)**: volvé a darle doble clic. A veces falla al cargar y la segunda vez anda. Si se repite varias veces seguidas, avisá.
+- **Aviso de error al descargar**: cerralo, esperá unos minutos y volvé a abrir la instancia.
