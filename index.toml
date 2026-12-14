@@ -1433,10 +1433,6 @@ file = "config/moonlight-common.toml"
 hash = "a6d5e783dc1469e925d4cf62f17a94ee2dff4ff025d9ed9e61b129581019cdf3"
 
 [[files]]
-file = "config/morepropulsion-server.toml"
-hash = "5f674a6ea099b2bafaa55d7d2e17ee7c984e58e893d28dd3deb0862036b9a5de"
-
-[[files]]
 file = "config/naturescompass-client.toml"
 hash = "a5d664ed8aeecd77bd09611cba93d5f8e3194da8140666d3e97a0c4973dd0981"
 
@@ -2043,11 +2039,6 @@ metafile = true
 [[files]]
 file = "mods/create-seats-third-person.pw.toml"
 hash = "ab88dd75fc9175d4515bed3d1f1eb46d617e01e743d2fe7b51822cba7622ef7f"
-metafile = true
-
-[[files]]
-file = "mods/create-simulated-jet-engines-aero-propulsion.pw.toml"
-hash = "a4c9ab7513b2527648387a32e784e35c15475cb9a24cae1b3e5ede950cc4d123"
 metafile = true
 
 [[files]]
