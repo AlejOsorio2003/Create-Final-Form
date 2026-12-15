@@ -2066,6 +2066,11 @@ hash = "9d6d5ba4ae6e44207f34ea73fa99225de7dff948d80906cd8709990086de1f7a"
 metafile = true
 
 [[files]]
+file = "mods/create-winery.pw.toml"
+hash = "cd6a52bd70e5abe5f018d664dbfa8a301b60635cd6744029d50fe15437f48f8c"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
@@ -2208,6 +2213,21 @@ metafile = true
 [[files]]
 file = "mods/let-it-walk.pw.toml"
 hash = "0bf08f8e608e27fcb8c7f198618e08e19dfa01602a892e8110ed04efeea23463"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-brewery-farm-charm-compat.pw.toml"
+hash = "b2165a8721bc0809510e22bbc2821ecb36ad177a4918077b9df54d9b5f74cb8d"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-farm-charm.pw.toml"
+hash = "246a4b4e7568cfc821b06685d223dc788ae8b32aa40c0974311a362ac311026b"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-foundation.pw.toml"
+hash = "1462d783a4cf72595fb4380717d9e399c57b5018aa8a1d662b1379b6fb9e7fbf"
 metafile = true
 
 [[files]]
