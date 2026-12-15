@@ -1976,6 +1976,11 @@ hash = "613a7fa70e1f16ef4325fcc01b5e383a1d4676dcf967a85be81a6b6fada5f46e"
 metafile = true
 
 [[files]]
+file = "mods/create-creating-space.pw.toml"
+hash = "6eb9e30ae102afeebadde1c062f3288ca1e259157eed5d46408e390e9772eb5d"
+metafile = true
+
+[[files]]
 file = "mods/create-diesel-generators.pw.toml"
 hash = "73a0218394869c104175e19faf62cf88e844f5f4b52db542ac74538430cdd7ae"
 metafile = true
