@@ -765,18 +765,6 @@ file = "config/createtreadmill-common.toml"
 hash = "df618d6bf60f4ac29d3e64577b8b30284050da52aa1b2314c11d1db3f41fc78e"
 
 [[files]]
-file = "config/creatingspace-client.toml"
-hash = "d5353104d4913b0c7ac12c33599ffdd224ca82edc86d78d255c4ab5222f830cb"
-
-[[files]]
-file = "config/creatingspace-common.toml"
-hash = "5162fde50a4c369c177cc4d6bb016f71b9bfaeae0be20e07839ccbcb20939dfb"
-
-[[files]]
-file = "config/creatingspace-server.toml"
-hash = "a5cb3d00e27451592baef64119fc4fbdc6052ae34d136cb8c31d7893002b8dd3"
-
-[[files]]
 file = "config/creatorsword-common.toml"
 hash = "d2d84be9a759efcd88d52fbd5ea74f5e3806f2d03a6e1b3b9a45cb8454eb51a1"
 
@@ -1973,11 +1961,6 @@ metafile = true
 [[files]]
 file = "mods/create-bits-n-bobs.pw.toml"
 hash = "613a7fa70e1f16ef4325fcc01b5e383a1d4676dcf967a85be81a6b6fada5f46e"
-metafile = true
-
-[[files]]
-file = "mods/create-creating-space.pw.toml"
-hash = "6eb9e30ae102afeebadde1c062f3288ca1e259157eed5d46408e390e9772eb5d"
 metafile = true
 
 [[files]]
