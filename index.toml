@@ -1146,7 +1146,7 @@ hash = "a6b686012757cda8a573371fc26233183f175d0e56359c24255dd7323b07f262"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "855c0f983c5fcf23976922a92c3a7f11bb55bfffdb41f2835ae81a5c2124ced3"
+hash = "4904ce9c0bd4acd48640dbfc028ed1e90df1d6e14d483a5bc39a22d54dd1ed5b"
 
 [[files]]
 file = "config/highlighter.toml"
@@ -1857,6 +1857,11 @@ hash = "657a01a86bbf8617e4726c77df08f708e43a3db12db74b837eebd8eb1d93faae"
 metafile = true
 
 [[files]]
+file = "mods/argentinasdelightreborn.pw.toml"
+hash = "81dc8410afe9195ef8e59088c469427f5a33a8d9f10eb564c92e25eb8c320d59"
+metafile = true
+
+[[files]]
 file = "mods/artifacts.pw.toml"
 hash = "df0b0f316ef6a5c3225f8ee00e53085b404b4388bcf8f118b0be1835d4daa271"
 metafile = true
@@ -2092,6 +2097,11 @@ hash = "e07e26a8bf2af1dd03c09f0361cc0b0067fbc20c8f0612c9f800113427b12c9d"
 metafile = true
 
 [[files]]
+file = "mods/diegesis.pw.toml"
+hash = "34d69f083699af1406f133e280dda1a115007dd6f73067ffe6dfae929a40215a"
+metafile = true
+
+[[files]]
 file = "mods/emf-compat-core.pw.toml"
 hash = "fd1aaf11d14082f9f9804a77a49e6ae42e83c9cfd9fbf5614e3af425e890fb6e"
 metafile = true
@@ -2114,6 +2124,11 @@ metafile = true
 [[files]]
 file = "mods/essential-mod.pw.toml"
 hash = "6f6543ddf05f41e110192fefc1ee32b8391d769af91098f5d00625e711bc4243"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "d9ed9ac8e0db9db29078dafa22bc2d86ac702f10863ae7cb1d5245111c5ea17b"
 metafile = true
 
 [[files]]
@@ -2144,6 +2159,11 @@ metafile = true
 [[files]]
 file = "mods/geckolib.pw.toml"
 hash = "4cf7eb494f48576e28895ee5f362878f95c6bad65372666106140fdae82d0c4c"
+metafile = true
+
+[[files]]
+file = "mods/hands-on-delight.pw.toml"
+hash = "0bcdccde2cd3418a25c2a7ec21f29b6e26a4db3f4f1fe33ef3ea0c18dbf6a1b8"
 metafile = true
 
 [[files]]

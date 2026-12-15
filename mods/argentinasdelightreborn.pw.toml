@@ -1,0 +1,13 @@
+name = "Argentina's delight Reborn"
+filename = "argentinasdelightreborn-0.0.23-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b4c81aba290dbc2bbbc0f0fe14fbc287465f094f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8256013
+project-id = 831127
