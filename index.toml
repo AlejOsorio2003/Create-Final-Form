@@ -1964,6 +1964,11 @@ hash = "613a7fa70e1f16ef4325fcc01b5e383a1d4676dcf967a85be81a6b6fada5f46e"
 metafile = true
 
 [[files]]
+file = "mods/create-connected.pw.toml"
+hash = "2bea059b57066969f446e31815ba7f47af26aa167e043f0c6f0188b128a166f2"
+metafile = true
+
+[[files]]
 file = "mods/create-diesel-generators.pw.toml"
 hash = "73a0218394869c104175e19faf62cf88e844f5f4b52db542ac74538430cdd7ae"
 metafile = true
@@ -2081,6 +2086,11 @@ metafile = true
 [[files]]
 file = "mods/dap-ur-homies.pw.toml"
 hash = "d7fa93825cb4298418a60be2cce6e2f5ca2195242dcdc79b8583323286b53e0a"
+metafile = true
+
+[[files]]
+file = "mods/deck-the-fir.pw.toml"
+hash = "875ac6bffeaf1b9954c1887e7262811deea0c611d066ab9a79788eb1d26c2878"
 metafile = true
 
 [[files]]
