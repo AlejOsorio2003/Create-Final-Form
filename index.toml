@@ -570,7 +570,7 @@ hash = "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270"
 
 [[files]]
 file = "config/create-stuff-additions.toml"
-hash = "e4a3988ff64923d8e08952951186cc6a67a5a04427766f5322c8e0a67077c5e5"
+hash = "c60ba18b0093c0b1c17715c944dcf11cf6d7d14e0fed985791a3f74c85708b26"
 
 [[files]]
 file = "config/create_central_kitchen-client.toml"
