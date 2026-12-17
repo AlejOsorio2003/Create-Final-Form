@@ -1389,6 +1389,10 @@ file = "config/lithostitched.json"
 hash = "d8a63933ec4757186a594debea59dd35724a0a895fe601b324f96217c28312df"
 
 [[files]]
+file = "config/loconautics-experimental.toml"
+hash = "31eecacd30c401e103e4c930dface08a720cc8dd67a2bf0ca0441dd4f0b2023e"
+
+[[files]]
 file = "config/lootr-client.toml"
 hash = "2e0eed967110c4fb2639f778388f5ea64a82781ccf75cdf43f44a971ed9c6b27"
 
@@ -1996,6 +2000,11 @@ metafile = true
 [[files]]
 file = "mods/create-fast-schematiccannon.pw.toml"
 hash = "e5e9bba2a89cf10702f9acc4c419810845c519a5685cd3b450f3e5ae147c6899"
+metafile = true
+
+[[files]]
+file = "mods/create-fluidlogistic.pw.toml"
+hash = "ec2ad114751b658baafda4d89ae9f6d81bd200368080f0bb8f06ccef851e3f36"
 metafile = true
 
 [[files]]
