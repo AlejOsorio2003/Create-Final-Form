@@ -1863,6 +1863,11 @@ hash = "df0b0f316ef6a5c3225f8ee00e53085b404b4388bcf8f118b0be1835d4daa271"
 metafile = true
 
 [[files]]
+file = "mods/artsandcrafts.pw.toml"
+hash = "f8379a1f1af239f612e8c325ff38e76ab1b69c6e59d19b78acdffb92e8674f10"
+metafile = true
+
+[[files]]
 file = "mods/azimuth-api.pw.toml"
 hash = "b57781f292afbad67aa4dddaa6a13f170301a488bd9d3e93d82158381fe98349"
 metafile = true
@@ -2200,6 +2205,11 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "50109154721adb4a72b7f2d034b1839aea2221d84bce2c40a6dfd98368363716"
+metafile = true
+
+[[files]]
+file = "mods/jinxedlib.pw.toml"
+hash = "1350afbe0b8ffcd889f3093b5e1feadb255224a1c887acbcc30a36e50450b351"
 metafile = true
 
 [[files]]
