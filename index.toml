@@ -1908,11 +1908,6 @@ hash = "026b577ef02aa5fc25e49d7ecc4aafef971f6f36b2d59c6f539b504e403bc9b8"
 metafile = true
 
 [[files]]
-file = "mods/chisels-bits.pw.toml"
-hash = "8aaa288e2c247574e33f15247e124e61eda2a7255fa784245eb8ebdeeecc0c77"
-metafile = true
-
-[[files]]
 file = "mods/citadel-1-21-1-port.pw.toml"
 hash = "3a0f7208a7863c154b7dbc6418c4686a7e5956444d6f9b05d9a33b0393cbafef"
 metafile = true
