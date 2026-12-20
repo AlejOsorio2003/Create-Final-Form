@@ -1745,6 +1745,10 @@ file = "config/waystones-common.toml"
 hash = "3aeaa2f32a68c4545c8bf3bfd11b1760414b00ce033c22e674d0131abb919ce5"
 
 [[files]]
+file = "config/weatherglass.properties"
+hash = "13fafab9cfd3212f144010bec0000b69beeeda71a17fe5460071bf073c723195"
+
+[[files]]
 file = "config/webdisplays_client.toml"
 hash = "04820c084bc06bdec2f0bf877d86f7baa69a64528addd302d3cc028f04e230ba"
 
