@@ -1834,6 +1834,10 @@ file = "mods/AeroStar-1.0.1-sablefix.jar"
 hash = "d2b94d5e8fbee4d96a9d11d1e74d90603f0125aff145beb6d0525d4e4aa4a1e7"
 
 [[files]]
+file = "mods/CinematicInteraction-ModdedStations-NeoForge-1.21.1-0.4.0.jar"
+hash = "0cdc7ea62b8c0786b6062139ad75e0731444911f422c2a1792f000f74b82c57b"
+
+[[files]]
 file = "mods/Create-Structures-Arise-1.21.1-NeoForge-176.49.50.jar"
 hash = "83b9f671fa9864883f83c19a3972bb5d6449fde2cae8a5d7ceeced2dd52a2947"
 
@@ -1918,11 +1922,6 @@ hash = "8aaa288e2c247574e33f15247e124e61eda2a7255fa784245eb8ebdeeecc0c77"
 metafile = true
 
 [[files]]
-file = "mods/cinematic-interactions-modded-stations.pw.toml"
-hash = "cfb7613965adc3a448375afa19307ff3c867eb75de150430d1d6f8b5b3831959"
-metafile = true
-
-[[files]]
 file = "mods/cinematic-interactions.pw.toml"
 hash = "2c44cb25112f901aa377a0ea611db8296420158ba2d715ca1ff82e84ecf0bc6c"
 metafile = true
@@ -1999,7 +1998,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-coasters-simulated.pw.toml"
-hash = "2f81f6a35628bbb9e1e77bd225820614f18b45f4b1a1e6866d5b04cee75dbf6b"
+hash = "d5ec31a858ce86144784a0b35bd6ce390a5066aa8c3dfae986602620df5afbb4"
 metafile = true
 
 [[files]]
@@ -2333,13 +2332,13 @@ hash = "0cca60e9230b218956581c84b9923bb228f454553e06ba14459b0f82e697b02e"
 metafile = true
 
 [[files]]
-file = "mods/petrolpark-library.pw.toml"
-hash = "67c2647285a8f3b8fcd509962ab934c93c64cba3d3c40df8d98a967d4a0089f7"
+file = "mods/petrolpark.pw.toml"
+hash = "448fe40be7c609b66649aa6284220edb86c17c74a786a78793065b336584a55d"
 metafile = true
 
 [[files]]
 file = "mods/petrols-parts.pw.toml"
-hash = "1edabe4c1263bf011a52b47bafe9ff768ba6dd3cf9254f3b31365992e05a3715"
+hash = "3aac913f3ae5feff4752db78662c83b5c829247daf295971402a162e100c0297"
 metafile = true
 
 [[files]]
@@ -2379,7 +2378,7 @@ metafile = true
 
 [[files]]
 file = "mods/sable-ragdolls.pw.toml"
-hash = "44988ea0309235eac8e49d360dfabb8fd9074592882316641e438cc281a4f747"
+hash = "fe14391e73d2d18ccd52bc9ddd3fe98127568355d8c5f7726004344a45d13209"
 metafile = true
 
 [[files]]
@@ -2480,11 +2479,6 @@ metafile = true
 [[files]]
 file = "mods/weather-glass.pw.toml"
 hash = "9c1b935973be408d1ac884150375b3214ea3356eb5b05f24c71b2e750544899e"
-metafile = true
-
-[[files]]
-file = "mods/weatherglasscreatecompat.pw.toml"
-hash = "99e5e151ff3d9b194f4c8da3bf0f0c0ae122ec620896ba0120913709c1d99d84"
 metafile = true
 
 [[files]]
