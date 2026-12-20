@@ -1746,7 +1746,7 @@ hash = "3aeaa2f32a68c4545c8bf3bfd11b1760414b00ce033c22e674d0131abb919ce5"
 
 [[files]]
 file = "config/weatherglass.properties"
-hash = "465d91405b4e0c066f76e5d6fb8a92b54e9b368357f6f48e6d14fc6c195a2689"
+hash = "a621213bd890f2f56fd495d8243add33b19708a26a72c0b748cf501c952b5e90"
 
 [[files]]
 file = "config/webdisplays_client.toml"
