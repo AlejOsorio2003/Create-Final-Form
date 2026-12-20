@@ -1,0 +1,13 @@
+name = "Diorama"
+filename = "diorama-0.15.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "352ed70ccfb521bc2d380b091c357a8a24949255"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10414434
+project-id = 1748961

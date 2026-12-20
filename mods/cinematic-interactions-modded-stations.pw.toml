@@ -1,0 +1,13 @@
+name = "Cinematic Interactions: Modded Stations"
+filename = "CinematicInteraction-ModdedStations-NeoForge-1.21.1-0.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2e3fb8c3dfb97e4c0b6bbf9a4d829a8aa5d5ea67"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9812459
+project-id = 1815384
